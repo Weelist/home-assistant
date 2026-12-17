@@ -1,0 +1,45 @@
+# With the Home Assistant people have and with the one that comes next.
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: home-assistant/actions/hassfest@master
+
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration
+
+  pytest:
+    name: pytest (${{ matrix.home-assistant }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - home-assistant: oldest supported
+            install: "pytest-homeassistant==2026.11.*"
+          - home-assistant: current
+            install: "pytest-homeassistant"
+          - home-assistant: next
+            install: "--pre pytest-homeassistant"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - run: pip install uv && uv pip install --system ${{ matrix.install }}
+      - run: pytest -q

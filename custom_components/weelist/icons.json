@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "todo": {
+      "list": {
+        "default": "mdi:check-all"
+      }
+    }
+  }
+}
