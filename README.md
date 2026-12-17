@@ -74,6 +74,12 @@ To disconnect it, open Weelist and go to **My profile > Privacy and security**. 
 
 Weelist has no due dates, so Home Assistant does not offer them on these lists.
 
+## Languages
+
+Its messages come in 57 languages, the ones Home Assistant and Weelist share, and follow the language of your Home
+Assistant. Voice depends on what its assistant understands in yours: in some languages it can add and tick off, in
+others only add, and in the rest not yet.
+
 ## Something does not work?
 
 [Open an issue](https://github.com/Weelist/home-assistant/issues) and attach the diagnostics: **Settings > Devices &
