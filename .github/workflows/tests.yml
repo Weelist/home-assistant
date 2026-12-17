@@ -1,15 +1,29 @@
-# With the Home Assistant people have and with the one that comes next.
+# Every day, with the Home Assistant people have and with the one that comes next.
+# If something breaks, GitHub sends an email, weeks before it reaches anybody.
 name: Tests
 
 on:
   push:
   pull_request:
+  schedule:
+    - cron: "23 5 * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
+  keep-going:
+    # GitHub switches off the daily runs of a public repository after 60 days without commits.
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/tests.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
   hassfest:
     runs-on: ubuntu-latest
     steps:
