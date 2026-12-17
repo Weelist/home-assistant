@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Tento účet Weelistu je už pripojený.",
+      "already_in_progress": "Weelist už pripájaš.",
+      "needs_my_home_assistant": "Weelist potrebuje My Home Assistant, aby ťa mohol vrátiť sem. Zapni ho pridaním `my:` do svojej konfigurácie a skús to znova.",
+      "reauth_successful": "Weelist je znova pripojený.",
+      "wrong_account": "Toto je iný účet Weelistu. Prihlás sa tým, ktorý si tu používal."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Pripojenie pre {account} už neplatí. Možno si Home Assistant odpojil v aplikácii Weelist. Povoľ ho znova, aby si tu ďalej videl svoje zoznamy.",
+        "title": "Pripoj Weelist znova"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "S Weelistom sa nepodarilo spojiť. Skús to znova o chvíľu."
+    },
+    "connection_removed": {
+      "message": "Pripojenie k Weelistu už neplatí. Pripoj ho znova v Nastavenia > Zariadenia a služby."
+    },
+    "empty_text": {
+      "message": "Napíš, čo chceš pridať."
+    },
+    "item_not_found": {
+      "message": "Toto už v zozname nie je."
+    },
+    "list_not_found": {
+      "message": "Tento zoznam už vo Weelistu nie je alebo sa už s tebou nezdieľa."
+    },
+    "not_allowed": {
+      "message": "Weelist túto zmenu nepovolil."
+    },
+    "quantity_too_long": {
+      "message": "Množstvo môže mať najviac {max} znakov."
+    },
+    "text_too_long": {
+      "message": "Text môže mať najviac {max} znakov."
+    },
+    "unexpected_answer": {
+      "message": "Weelist poslal neočakávanú odpoveď."
+    }
+  }
+}

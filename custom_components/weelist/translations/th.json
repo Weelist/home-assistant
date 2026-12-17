@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "บัญชี Weelist นี้เชื่อมต่อไว้แล้ว",
+      "already_in_progress": "คุณกำลังเชื่อมต่อ Weelist อยู่",
+      "needs_my_home_assistant": "Weelist ต้องใช้ My Home Assistant เพื่อพาคุณกลับมาที่นี่ เปิดใช้โดยเพิ่ม `my:` ในการตั้งค่า แล้วลองอีกครั้ง",
+      "reauth_successful": "Weelist เชื่อมต่ออีกครั้งแล้ว",
+      "wrong_account": "นี่เป็นบัญชี Weelist อื่น กรุณาเข้าสู่ระบบด้วยบัญชีที่คุณเคยใช้ที่นี่"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "การเชื่อมต่อกับ {account} ใช้ไม่ได้แล้ว บางทีคุณอาจตัด Home Assistant ออกจากแอป Weelist กรุณาอนุญาตอีกครั้งเพื่อดูรายการของคุณที่นี่ต่อไป",
+        "title": "เชื่อมต่อ Weelist อีกครั้ง"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "เชื่อมต่อกับ Weelist ไม่ได้ ลองใหม่อีกครั้งในอีกสักครู่"
+    },
+    "connection_removed": {
+      "message": "การเชื่อมต่อกับ Weelist ใช้ไม่ได้แล้ว กรุณาเชื่อมต่อใหม่ที่ Settings > Devices & services"
+    },
+    "empty_text": {
+      "message": "พิมพ์สิ่งที่ต้องการเพิ่ม"
+    },
+    "item_not_found": {
+      "message": "สิ่งนั้นไม่อยู่ในรายการแล้ว"
+    },
+    "list_not_found": {
+      "message": "รายการนั้นไม่อยู่ใน Weelist แล้ว หรือไม่ได้แชร์กับคุณอีกต่อไป"
+    },
+    "not_allowed": {
+      "message": "Weelist ไม่อนุญาตการเปลี่ยนแปลงนั้น"
+    },
+    "quantity_too_long": {
+      "message": "จำนวนยาวได้ไม่เกิน {max} อักขระ"
+    },
+    "text_too_long": {
+      "message": "ข้อความยาวได้ไม่เกิน {max} อักขระ"
+    },
+    "unexpected_answer": {
+      "message": "Weelist ตอบกลับมาด้วยสิ่งที่ไม่คาดคิด"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Tá an cuntas Weelist seo ceangailte cheana féin.",
+      "already_in_progress": "Tá Weelist á cheangal agat cheana féin.",
+      "needs_my_home_assistant": "Teastaíonn My Home Assistant ó Weelist chun tú a thabhairt ar ais anseo. Cuir ar siúl é trí `my:` a chur le do chumraíocht agus bain triail eile as.",
+      "reauth_successful": "Tá Weelist ceangailte arís.",
+      "wrong_account": "Is cuntas Weelist eile é sin. Logáil isteach leis an gceann a bhí in úsáid agat anseo."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Níl an nasc le {account} bailí a thuilleadh. B'fhéidir gur dhícheangail tú Home Assistant ón aip Weelist. Ceadaigh arís é chun do liostaí a fheiceáil anseo i gcónaí.",
+        "title": "Ceangail Weelist arís"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Níorbh fhéidir ceangal le Weelist. Bain triail eile as ar ball."
+    },
+    "connection_removed": {
+      "message": "Níl an nasc le Weelist bailí a thuilleadh. Ceangail arís é: Socruithe > Gléasanna & seirbhísí."
+    },
+    "empty_text": {
+      "message": "Scríobh an rud ba mhaith leat a chur leis."
+    },
+    "item_not_found": {
+      "message": "Níl sin ar an liosta a thuilleadh."
+    },
+    "list_not_found": {
+      "message": "Níl an liosta sin i Weelist a thuilleadh, nó ní roinntear leat í a thuilleadh."
+    },
+    "not_allowed": {
+      "message": "Níor cheadaigh Weelist an t-athrú sin."
+    },
+    "quantity_too_long": {
+      "message": "Féadann an méid suas le {max} carachtar a bheith ann."
+    },
+    "text_too_long": {
+      "message": "Féadann an téacs suas le {max} carachtar a bheith ann."
+    },
+    "unexpected_answer": {
+      "message": "Thug Weelist freagra gan choinne."
+    }
+  }
+}

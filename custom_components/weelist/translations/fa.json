@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "این حساب Weelist از قبل وصل است.",
+      "already_in_progress": "همین حالا دارید Weelist را وصل می‌کنید.",
+      "needs_my_home_assistant": "Weelist برای برگرداندنتان به اینجا به My Home Assistant نیاز دارد. با افزودن `my:` به پیکربندی‌تان آن را روشن کنید و دوباره امتحان کنید.",
+      "reauth_successful": "Weelist دوباره وصل شد.",
+      "wrong_account": "این حساب Weelist دیگری است. با همان حسابی وارد شوید که اینجا استفاده می‌کردید."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "اتصال با {account} دیگر معتبر نیست. شاید Home Assistant را از برنامهٔ Weelist قطع کرده‌اید. دوباره اجازه‌اش بدهید تا فهرست‌هایتان را اینجا ببینید.",
+        "title": "دوباره Weelist را وصل کنید"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "وصل شدن به Weelist ممکن نشد. چند لحظهٔ دیگر دوباره امتحان کنید."
+    },
+    "connection_removed": {
+      "message": "اتصال با Weelist دیگر معتبر نیست. دوباره آن را در پیکربندی > Devices & services وصل کنید."
+    },
+    "empty_text": {
+      "message": "بنویسید چه چیزی را می‌خواهید اضافه کنید."
+    },
+    "item_not_found": {
+      "message": "این دیگر در فهرست نیست."
+    },
+    "list_not_found": {
+      "message": "این فهرست دیگر در Weelist نیست یا دیگر با شما به اشتراک گذاشته نمی‌شود."
+    },
+    "not_allowed": {
+      "message": "Weelist این تغییر را نپذیرفت."
+    },
+    "quantity_too_long": {
+      "message": "مقدار می‌تواند تا {max} نویسه باشد."
+    },
+    "text_too_long": {
+      "message": "متن می‌تواند تا {max} نویسه باشد."
+    },
+    "unexpected_answer": {
+      "message": "Weelist پاسخی غیرمنتظره داد."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "यो Weelist खाता पहिल्यै जोडिएको छ।",
+      "already_in_progress": "तपाईं पहिल्यै Weelist जोड्दै हुनुहुन्छ।",
+      "needs_my_home_assistant": "तपाईंलाई यहाँ फर्काउन Weelist लाई My Home Assistant चाहिन्छ। आफ्नो कन्फिगरेसनमा `my:` थपेर त्यसलाई सक्रिय गर्नुहोस् र फेरि प्रयास गर्नुहोस्।",
+      "reauth_successful": "Weelist फेरि जोडिएको छ।",
+      "wrong_account": "यो अर्कै Weelist खाता हो। यहाँ प्रयोग गर्दै आउनुभएको खातामै लगइन गर्नुहोस्।"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} को जडान अब मान्य छैन। सायद तपाईंले Weelist एपबाट Home Assistant लाई विच्छेद गर्नुभयो। यहाँ आफ्ना सूची हेरिरहन फेरि अनुमति दिनुहोस्।",
+        "title": "Weelist फेरि जोड्नुहोस्"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist सँग जोडिन सकिएन। केही बेरपछि फेरि प्रयास गर्नुहोस्।"
+    },
+    "connection_removed": {
+      "message": "Weelist को जडान अब मान्य छैन। यसलाई सेटिङहरू > Devices & services मा फेरि जोड्नुहोस्।"
+    },
+    "empty_text": {
+      "message": "थप्न चाहेको कुरा लेख्नुहोस्।"
+    },
+    "item_not_found": {
+      "message": "त्यो कुरा अब सूचीमा छैन।"
+    },
+    "list_not_found": {
+      "message": "त्यो सूची अब Weelist मा छैन वा तपाईंसँग साझा गरिएको छैन।"
+    },
+    "not_allowed": {
+      "message": "Weelist ले त्यो परिवर्तन गर्न दिएन।"
+    },
+    "quantity_too_long": {
+      "message": "परिमाणमा बढीमा {max} अक्षर हुन सक्छ।"
+    },
+    "text_too_long": {
+      "message": "पाठमा बढीमा {max} अक्षर हुन सक्छ।"
+    },
+    "unexpected_answer": {
+      "message": "Weelist ले अप्रत्याशित जवाफ दियो।"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Weelist kontu hau konektatuta dago jada.",
+      "already_in_progress": "Weelist konektatzen ari zara jada.",
+      "needs_my_home_assistant": "Weelist-ek My Home Assistant behar du hona bueltatzeko. Aktibatu `my:` zure konfigurazioan gehituta eta saiatu berriro.",
+      "reauth_successful": "Weelist berriro konektatuta dago.",
+      "wrong_account": "Hori beste Weelist kontu bat da. Sartu hemen erabiltzen zenuenarekin."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} kontuarekiko konexioak ez du balio jada. Agian Home Assistant deskonektatu duzu Weelist-eko aplikaziotik. Baimendu berriro, hemen zure zerrendak ikusten jarraitzeko.",
+        "title": "Konektatu Weelist berriro"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Ezin izan da Weelist-ekin konektatu. Saiatu berriro une batean."
+    },
+    "connection_removed": {
+      "message": "Weelist-ekiko konexioak ez du balio jada. Konektatu berriro Ezarpenak > Gailuak eta zerbitzuak atalean."
+    },
+    "empty_text": {
+      "message": "Idatzi gehitu nahi duzuna."
+    },
+    "item_not_found": {
+      "message": "Hori ez dago jada zerrendan."
+    },
+    "list_not_found": {
+      "message": "Zerrenda hori ez dago jada Weelist-en, edo ez dute zurekin partekatzen jada."
+    },
+    "not_allowed": {
+      "message": "Weelist-ek ez du aldaketa hori baimendu."
+    },
+    "quantity_too_long": {
+      "message": "Kopuruak {max} karaktere izan ditzake gehienez."
+    },
+    "text_too_long": {
+      "message": "Testuak {max} karaktere izan ditzake gehienez."
+    },
+    "unexpected_answer": {
+      "message": "Weelist-ek ustekabeko erantzun bat eman du."
+    }
+  }
+}

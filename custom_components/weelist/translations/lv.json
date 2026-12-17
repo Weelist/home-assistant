@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Šis Weelist konts jau ir savienots.",
+      "already_in_progress": "Tu jau savieno Weelist.",
+      "needs_my_home_assistant": "Weelist vajag My Home Assistant, lai tevi atgrieztu šeit. Ieslēdz to, pievienojot `my:` savai konfigurācijai, un mēģini vēlreiz.",
+      "reauth_successful": "Weelist atkal ir savienots.",
+      "wrong_account": "Tas ir cits Weelist konts. Pieraksties ar to, ko lietoji šeit."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Savienojums ar {account} vairs nav spēkā. Varbūt tu atvienoji Home Assistant Weelist lietotnē. Atļauj to vēlreiz, lai šeit turpinātu redzēt savus sarakstus.",
+        "title": "Savieno Weelist vēlreiz"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Neizdevās savienoties ar Weelist. Pamēģini vēlreiz pēc brīža."
+    },
+    "connection_removed": {
+      "message": "Savienojums ar Weelist vairs nav spēkā. Savieno to vēlreiz sadaļā Konfigurācija > Ierīces un pakalpojumi."
+    },
+    "empty_text": {
+      "message": "Ieraksti, ko vēlies pievienot."
+    },
+    "item_not_found": {
+      "message": "Tā vairs nav sarakstā."
+    },
+    "list_not_found": {
+      "message": "Šī saraksta vairs nav Weelist, vai arī to vairs nekopīgo ar tevi."
+    },
+    "not_allowed": {
+      "message": "Weelist neatļāva šo izmaiņu."
+    },
+    "quantity_too_long": {
+      "message": "Daudzums var būt līdz {max} rakstzīmēm."
+    },
+    "text_too_long": {
+      "message": "Teksts var būt līdz {max} rakstzīmēm."
+    },
+    "unexpected_answer": {
+      "message": "Weelist sniedza negaidītu atbildi."
+    }
+  }
+}

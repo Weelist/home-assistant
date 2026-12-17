@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Այս Weelist հաշիվն արդեն միացված է։",
+      "already_in_progress": "Դու արդեն միացնում ես Weelist-ը։",
+      "needs_my_home_assistant": "Weelist-ին պետք է My Home Assistant, որ քեզ հետ բերի այստեղ։ Միացրու այն՝ քո կարգավորումներին ավելացնելով `my:`, և նորից փորձիր։",
+      "reauth_successful": "Weelist-ը նորից միացված է։",
+      "wrong_account": "Սա Weelist-ի մեկ այլ հաշիվ է։ Մտիր այն հաշվով, որ օգտագործում էիր այստեղ։"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Կապը {account}-ի հետ այլևս չի գործում։ Գուցե Home Assistant-ն անջատել ես Weelist հավելվածից։ Նորից թույլատրիր, որ այստեղ շարունակես տեսնել քո ցուցակները։",
+        "title": "Նորից միացրու Weelist-ը"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Չհաջողվեց կապվել Weelist-ի հետ։ Մի պահից նորից փորձիր։"
+    },
+    "connection_removed": {
+      "message": "Կապը Weelist-ի հետ այլևս չի գործում։ Նորից միացրու այն՝ Կարգավորումներ > Devices & services։"
+    },
+    "empty_text": {
+      "message": "Գրիր, թե ինչ ես ուզում ավելացնել։"
+    },
+    "item_not_found": {
+      "message": "Դա այլևս ցուցակում չկա։"
+    },
+    "list_not_found": {
+      "message": "Այդ ցուցակն այլևս Weelist-ում չկա, կամ այլևս չի կիսվում քեզ հետ։"
+    },
+    "not_allowed": {
+      "message": "Weelist-ը չթույլատրեց այդ փոփոխությունը։"
+    },
+    "quantity_too_long": {
+      "message": "Քանակը կարող է ունենալ առավելագույնը {max} նիշ։"
+    },
+    "text_too_long": {
+      "message": "Տեքստը կարող է ունենալ առավելագույնը {max} նիշ։"
+    },
+    "unexpected_answer": {
+      "message": "Weelist-ը չսպասված պատասխան տվեց։"
+    }
+  }
+}

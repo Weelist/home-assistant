@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "ეს Weelist-ის ანგარიში უკვე დაკავშირებულია.",
+      "already_in_progress": "Weelist-ს უკვე აკავშირებ.",
+      "needs_my_home_assistant": "Weelist-ს My Home Assistant სჭირდება, რომ აქ დაგაბრუნოს. ჩართე ის: დაამატე `my:` შენს კონფიგურაციაში და თავიდან სცადე.",
+      "reauth_successful": "Weelist ისევ დაკავშირებულია.",
+      "wrong_account": "ეს Weelist-ის სხვა ანგარიშია. შედი იმით, რომელსაც აქ იყენებდი."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account}-თან კავშირი აღარ მოქმედებს. შესაძლოა Home Assistant Weelist-ის აპლიკაციიდან გათიშე. ისევ დაუშვი, რომ აქ შენი სიები კვლავ ხედავდე.",
+        "title": "Weelist-ის ხელახლა დაკავშირება"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist-თან დაკავშირება ვერ მოხერხდა. ცოტა ხანში თავიდან სცადე."
+    },
+    "connection_removed": {
+      "message": "Weelist-თან კავშირი აღარ მოქმედებს. ისევ დააკავშირე: პარამეტრები > Devices & services."
+    },
+    "empty_text": {
+      "message": "ჩაწერე, რისი დამატებაც გინდა."
+    },
+    "item_not_found": {
+      "message": "ის სიაში აღარ არის."
+    },
+    "list_not_found": {
+      "message": "ეს სია Weelist-ში აღარ არის ან აღარ გიზიარებენ."
+    },
+    "not_allowed": {
+      "message": "Weelist-მა ეს ცვლილება არ დაუშვა."
+    },
+    "quantity_too_long": {
+      "message": "რაოდენობას შეიძლება ჰქონდეს მაქსიმუმ {max} სიმბოლო."
+    },
+    "text_too_long": {
+      "message": "ტექსტს შეიძლება ჰქონდეს მაქსიმუმ {max} სიმბოლო."
+    },
+    "unexpected_answer": {
+      "message": "Weelist-მა მოულოდნელი პასუხი დააბრუნა."
+    }
+  }
+}

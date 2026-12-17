@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "这个 Weelist 账号已经连接过了。",
+      "already_in_progress": "你正在连接 Weelist。",
+      "needs_my_home_assistant": "Weelist 需要 My Home Assistant 才能带你回到这里。请在配置里加上 `my:` 来启用它，然后再试一次。",
+      "reauth_successful": "Weelist 又连上了。",
+      "wrong_account": "这是另一个 Weelist 账号。请登录你之前在这里用的那个。"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "与 {account} 的连接已经失效。可能是你在 Weelist 应用里断开了 Home Assistant。请重新允许，才能继续在这里看到你的清单。",
+        "title": "重新连接 Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "无法连接到 Weelist。请稍后再试。"
+    },
+    "connection_removed": {
+      "message": "与 Weelist 的连接已经失效。请在“设置 > 设备与服务”里重新连接。"
+    },
+    "empty_text": {
+      "message": "请输入你要添加的内容。"
+    },
+    "item_not_found": {
+      "message": "这一项已经不在清单里了。"
+    },
+    "list_not_found": {
+      "message": "这份清单已不在 Weelist 里，或者已经不再与你共享。"
+    },
+    "not_allowed": {
+      "message": "Weelist 不允许这个改动。"
+    },
+    "quantity_too_long": {
+      "message": "数量最多可以有 {max} 个字符。"
+    },
+    "text_too_long": {
+      "message": "文字最多可以有 {max} 个字符。"
+    },
+    "unexpected_answer": {
+      "message": "Weelist 返回了意料之外的响应。"
+    }
+  }
+}

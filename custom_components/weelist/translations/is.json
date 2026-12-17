@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Þessi Weelist-aðgangur er þegar tengdur.",
+      "already_in_progress": "Þú ert nú þegar að tengja Weelist.",
+      "needs_my_home_assistant": "Weelist þarf My Home Assistant til að koma þér aftur hingað. Kveiktu á því með því að bæta `my:` við stillingarnar þínar og reyndu aftur.",
+      "reauth_successful": "Weelist er tengt aftur.",
+      "wrong_account": "Þetta er annar Weelist-aðgangur. Skráðu þig inn með þeim sem þú notaðir hér."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Tengingin við {account} gildir ekki lengur. Kannski aftengdirðu Home Assistant í Weelist-appinu. Leyfðu hana aftur til að halda áfram að sjá listana þína hér.",
+        "title": "Tengdu Weelist aftur"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Ekki tókst að tengjast Weelist. Reyndu aftur eftir augnablik."
+    },
+    "connection_removed": {
+      "message": "Tengingin við Weelist gildir ekki lengur. Tengdu hana aftur í Stillingar > Tæki og þjónustur."
+    },
+    "empty_text": {
+      "message": "Skrifaðu það sem þú vilt bæta við."
+    },
+    "item_not_found": {
+      "message": "Þetta er ekki lengur á listanum."
+    },
+    "list_not_found": {
+      "message": "Þessi listi er ekki lengur í Weelist eða er ekki lengur deilt með þér."
+    },
+    "not_allowed": {
+      "message": "Weelist leyfði ekki þessa breytingu."
+    },
+    "quantity_too_long": {
+      "message": "Magnið má vera allt að {max} stafir."
+    },
+    "text_too_long": {
+      "message": "Textinn má vera allt að {max} stafir."
+    },
+    "unexpected_answer": {
+      "message": "Weelist gaf óvænt svar."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "এই Weelist অ্যাকাউন্ট আগেই যুক্ত করা আছে।",
+      "already_in_progress": "আপনি আগে থেকেই Weelist যুক্ত করছেন।",
+      "needs_my_home_assistant": "আপনাকে এখানে ফিরিয়ে আনতে Weelist-এর My Home Assistant দরকার। আপনার কনফিগারেশনে `my:` যোগ করে সেটি চালু করুন এবং আবার চেষ্টা করুন।",
+      "reauth_successful": "Weelist আবার যুক্ত হয়েছে।",
+      "wrong_account": "এটি অন্য একটি Weelist অ্যাকাউন্ট। এখানে যে অ্যাকাউন্ট ব্যবহার করতেন, তাতেই ঢুকুন।"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account}-এর সংযোগ আর বৈধ নেই। হয়তো আপনি Weelist অ্যাপ থেকে Home Assistant-কে বিচ্ছিন্ন করেছিলেন। এখানে আপনার তালিকা দেখতে থাকতে আবার অনুমতি দিন।",
+        "title": "Weelist আবার যুক্ত করুন"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist-এর সঙ্গে সংযোগ করা যায়নি। কিছুক্ষণ পরে আবার চেষ্টা করুন।"
+    },
+    "connection_removed": {
+      "message": "Weelist-এর সংযোগ আর বৈধ নেই। Settings > Devices & services-এ গিয়ে আবার যুক্ত করুন।"
+    },
+    "empty_text": {
+      "message": "যা যোগ করতে চান তা লিখুন।"
+    },
+    "item_not_found": {
+      "message": "এটি আর তালিকায় নেই।"
+    },
+    "list_not_found": {
+      "message": "এই তালিকা আর Weelist-এ নেই, অথবা আর আপনার সঙ্গে ভাগ করা নেই।"
+    },
+    "not_allowed": {
+      "message": "Weelist এই বদল করতে দেয়নি।"
+    },
+    "quantity_too_long": {
+      "message": "পরিমাণে সর্বোচ্চ {max}টি অক্ষর থাকতে পারে।"
+    },
+    "text_too_long": {
+      "message": "লেখায় সর্বোচ্চ {max}টি অক্ষর থাকতে পারে।"
+    },
+    "unexpected_answer": {
+      "message": "Weelist অপ্রত্যাশিত উত্তর দিয়েছে।"
+    }
+  }
+}

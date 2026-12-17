@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "ఈ Weelist ఖాతా ఇప్పటికే కనెక్ట్ అయి ఉంది.",
+      "already_in_progress": "మీరు ఇప్పటికే Weelistను కనెక్ట్ చేస్తున్నారు.",
+      "needs_my_home_assistant": "మిమ్మల్ని తిరిగి ఇక్కడికి తీసుకురావడానికి Weelistకు My Home Assistant అవసరం. మీ కాన్ఫిగరేషన్‌లో `my:` జోడించి దాన్ని ఆన్ చేసి, మళ్లీ ప్రయత్నించండి.",
+      "reauth_successful": "Weelist మళ్లీ కనెక్ట్ అయింది.",
+      "wrong_account": "అది వేరే Weelist ఖాతా. ఇక్కడ మీరు వాడుతున్న దానితో లాగిన్ అవ్వండి."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account}తో కనెక్షన్ ఇక చెల్లదు. బహుశా Weelist యాప్ నుంచి Home Assistantను డిస్‌కనెక్ట్ చేసి ఉంటారు. ఇక్కడ మీ జాబితాలను చూస్తూ ఉండటానికి, మళ్లీ అనుమతించండి.",
+        "title": "Weelistను మళ్లీ కనెక్ట్ చేయండి"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelistకు కనెక్ట్ కాలేకపోయాం. కాసేపటి తర్వాత మళ్లీ ప్రయత్నించండి."
+    },
+    "connection_removed": {
+      "message": "Weelistతో కనెక్షన్ ఇక చెల్లదు. Settings > Devices & servicesలో మళ్లీ కనెక్ట్ చేయండి."
+    },
+    "empty_text": {
+      "message": "జోడించాలనుకున్నది రాయండి."
+    },
+    "item_not_found": {
+      "message": "అది ఇప్పుడు జాబితాలో లేదు."
+    },
+    "list_not_found": {
+      "message": "ఆ జాబితా ఇప్పుడు Weelistలో లేదు, లేదా మీతో షేర్ కావడం లేదు."
+    },
+    "not_allowed": {
+      "message": "Weelist ఆ మార్పును అనుమతించలేదు."
+    },
+    "quantity_too_long": {
+      "message": "పరిమాణం గరిష్ఠంగా {max} అక్షరాలు ఉండవచ్చు."
+    },
+    "text_too_long": {
+      "message": "టెక్స్ట్ గరిష్ఠంగా {max} అక్షరాలు ఉండవచ్చు."
+    },
+    "unexpected_answer": {
+      "message": "Weelist ఊహించని సమాధానం ఇచ్చింది."
+    }
+  }
+}

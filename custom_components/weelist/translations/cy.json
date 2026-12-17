@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Mae'r cyfrif Weelist hwn eisoes wedi'i gysylltu.",
+      "already_in_progress": "Rwyt ti eisoes yn cysylltu Weelist.",
+      "needs_my_home_assistant": "Mae angen My Home Assistant ar Weelist i dy ddod â di yn ôl yma. Galluoga ef trwy ychwanegu `my:` at dy ffurfweddiad a thria eto.",
+      "reauth_successful": "Mae Weelist wedi'i gysylltu eto.",
+      "wrong_account": "Cyfrif Weelist arall yw hwnnw. Mewngofnoda gyda'r un roeddet ti'n ei ddefnyddio yma."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Nid yw'r cysylltiad â {account} yn ddilys mwyach. Efallai dy fod wedi datgysylltu Home Assistant o ap Weelist. Caniatâ ef eto i barhau i weld dy restrau yma.",
+        "title": "Cysyllta Weelist eto"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Doedd dim modd cysylltu â Weelist. Tria eto ymhen ychydig."
+    },
+    "connection_removed": {
+      "message": "Nid yw'r cysylltiad â Weelist yn ddilys mwyach. Cysyllta ef eto yn Gosodiadau > Dyfeisiau a gwasanaethau."
+    },
+    "empty_text": {
+      "message": "Ysgrifenna'r hyn rwyt ti eisiau ei ychwanegu."
+    },
+    "item_not_found": {
+      "message": "Nid yw hynny ar y rhestr mwyach."
+    },
+    "list_not_found": {
+      "message": "Nid yw'r rhestr honno yn Weelist mwyach, neu nid yw'n cael ei rhannu â ti mwyach."
+    },
+    "not_allowed": {
+      "message": "Ni chaniataodd Weelist y newid hwnnw."
+    },
+    "quantity_too_long": {
+      "message": "Gall y swm fod hyd at {max} nod."
+    },
+    "text_too_long": {
+      "message": "Gall y testun fod hyd at {max} nod."
+    },
+    "unexpected_answer": {
+      "message": "Rhoddodd Weelist ateb annisgwyl."
+    }
+  }
+}

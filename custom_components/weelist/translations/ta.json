@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "இந்த Weelist கணக்கு ஏற்கெனவே இணைக்கப்பட்டுள்ளது.",
+      "already_in_progress": "Weelist-ஐ ஏற்கெனவே இணைத்துக்கொண்டிருக்கிறீர்கள்.",
+      "needs_my_home_assistant": "உங்களை இங்கே திரும்ப அழைத்து வர Weelist-க்கு My Home Assistant தேவை. உங்கள் அமைப்பில் `my:` சேர்த்து அதை இயக்கி, மீண்டும் முயலுங்கள்.",
+      "reauth_successful": "Weelist மீண்டும் இணைக்கப்பட்டது.",
+      "wrong_account": "இது வேறொரு Weelist கணக்கு. இங்கே பயன்படுத்தியதில் உள்நுழையுங்கள்."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} உடனான இணைப்பு இனி செல்லாது. Weelist ஆப்பிலிருந்து Home Assistant-ஐத் துண்டித்திருக்கலாம். உங்கள் பட்டியல்களை இங்கே தொடர்ந்து பார்க்க, மீண்டும் அனுமதியுங்கள்.",
+        "title": "Weelist-ஐ மீண்டும் இணையுங்கள்"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist-உடன் இணைய முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலுங்கள்."
+    },
+    "connection_removed": {
+      "message": "Weelist உடனான இணைப்பு இனி செல்லாது. Settings > Devices & services-இல் மீண்டும் இணையுங்கள்."
+    },
+    "empty_text": {
+      "message": "சேர்க்க வேண்டியதை எழுதுங்கள்."
+    },
+    "item_not_found": {
+      "message": "அது இப்போது பட்டியலில் இல்லை."
+    },
+    "list_not_found": {
+      "message": "அந்தப் பட்டியல் Weelist-இல் இல்லை, அல்லது அது இனி உங்களுடன் பகிரப்படவில்லை."
+    },
+    "not_allowed": {
+      "message": "Weelist அந்த மாற்றத்தை அனுமதிக்கவில்லை."
+    },
+    "quantity_too_long": {
+      "message": "அளவு அதிகபட்சம் {max} எழுத்துகள் வரை இருக்கலாம்."
+    },
+    "text_too_long": {
+      "message": "உரை அதிகபட்சம் {max} எழுத்துகள் வரை இருக்கலாம்."
+    },
+    "unexpected_answer": {
+      "message": "Weelist எதிர்பாராத பதிலை அளித்தது."
+    }
+  }
+}

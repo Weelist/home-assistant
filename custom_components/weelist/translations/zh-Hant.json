@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "這個 Weelist 帳號已經連接過了。",
+      "already_in_progress": "你正在連接 Weelist。",
+      "needs_my_home_assistant": "Weelist 需要 My Home Assistant 才能帶你回到這裡。請在設定中加入 `my:` 來啟用它，然後再試一次。",
+      "reauth_successful": "Weelist 又連上了。",
+      "wrong_account": "這是另一個 Weelist 帳號。請登入你之前在這裡用的那個。"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "與 {account} 的連線已經失效。可能是你在 Weelist 應用程式裡中斷了 Home Assistant 的連線。請重新允許，才能繼續在這裡看到你的清單。",
+        "title": "重新連接 Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "無法連線到 Weelist。請稍後再試。"
+    },
+    "connection_removed": {
+      "message": "與 Weelist 的連線已經失效。請在「設定 > 裝置與服務」裡重新連接。"
+    },
+    "empty_text": {
+      "message": "請輸入你要新增的內容。"
+    },
+    "item_not_found": {
+      "message": "這個項目已經不在清單裡了。"
+    },
+    "list_not_found": {
+      "message": "這份清單已不在 Weelist 裡，或已不再與你共享。"
+    },
+    "not_allowed": {
+      "message": "Weelist 不允許這個變更。"
+    },
+    "quantity_too_long": {
+      "message": "數量最多可以有 {max} 個字元。"
+    },
+    "text_too_long": {
+      "message": "文字最多可以有 {max} 個字元。"
+    },
+    "unexpected_answer": {
+      "message": "Weelist 回傳了意料之外的回應。"
+    }
+  }
+}

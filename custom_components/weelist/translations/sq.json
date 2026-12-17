@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Kjo llogari e Weelist është e lidhur tashmë.",
+      "already_in_progress": "Po e lidh tashmë Weelist.",
+      "needs_my_home_assistant": "Weelist ka nevojë për My Home Assistant që të të kthejë këtu. Aktivizoje duke shtuar `my:` te konfigurimi yt dhe provo përsëri.",
+      "reauth_successful": "Weelist është lidhur përsëri.",
+      "wrong_account": "Kjo është një llogari tjetër e Weelist. Hyr me atë që përdorje këtu."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Lidhja me {account} nuk vlen më. Ndoshta e ke shkëputur Home Assistant nga aplikacioni i Weelist. Lejoje përsëri që të vazhdosh t'i shohësh këtu listat e tua.",
+        "title": "Lidhe Weelist përsëri"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Nuk u lidh dot me Weelist. Provo përsëri pas pak."
+    },
+    "connection_removed": {
+      "message": "Lidhja me Weelist nuk vlen më. Lidhe përsëri te Cilësimet > Pajisjet dhe shërbimet."
+    },
+    "empty_text": {
+      "message": "Shkruaj atë që do të shtosh."
+    },
+    "item_not_found": {
+      "message": "Kjo nuk është më në listë."
+    },
+    "list_not_found": {
+      "message": "Ajo listë nuk është më në Weelist ose nuk ndahet më me ty."
+    },
+    "not_allowed": {
+      "message": "Weelist nuk e lejoi atë ndryshim."
+    },
+    "quantity_too_long": {
+      "message": "Sasia mund të ketë deri në {max} karaktere."
+    },
+    "text_too_long": {
+      "message": "Teksti mund të ketë deri në {max} karaktere."
+    },
+    "unexpected_answer": {
+      "message": "Weelist dha një përgjigje të papritur."
+    }
+  }
+}

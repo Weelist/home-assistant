@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Ez a Weelist-fiók már össze van kapcsolva.",
+      "already_in_progress": "A Weelist összekapcsolása már folyamatban van.",
+      "needs_my_home_assistant": "A Weelistnek szüksége van a My Home Assistantra, hogy visszahozzon ide. Kapcsold be úgy, hogy hozzáadod a `my:` sort a konfigurációhoz, és próbáld újra.",
+      "reauth_successful": "A Weelist újra össze van kapcsolva.",
+      "wrong_account": "Ez egy másik Weelist-fiók. Azzal lépj be, amelyiket itt használtad."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "A kapcsolat a(z) {account} fiókkal már nem érvényes. Lehet, hogy a Weelist alkalmazásból leválasztottad a Home Assistantot. Engedélyezd újra, hogy továbbra is itt lásd a listáidat.",
+        "title": "Kapcsold újra össze a Weelistet"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Nem sikerült kapcsolódni a Weelisthez. Próbáld újra egy pillanat múlva."
+    },
+    "connection_removed": {
+      "message": "A Weelisthez való kapcsolat már nem érvényes. Kapcsold össze újra itt: Beállítások > Eszközök és szolgáltatások."
+    },
+    "empty_text": {
+      "message": "Írd be, mit szeretnél hozzáadni."
+    },
+    "item_not_found": {
+      "message": "Ez már nincs a listán."
+    },
+    "list_not_found": {
+      "message": "Ez a lista már nincs a Weelistben, vagy már nem osztják meg veled."
+    },
+    "not_allowed": {
+      "message": "A Weelist nem engedélyezte ezt a módosítást."
+    },
+    "quantity_too_long": {
+      "message": "A mennyiség legfeljebb {max} karakter lehet."
+    },
+    "text_too_long": {
+      "message": "A szöveg legfeljebb {max} karakter lehet."
+    },
+    "unexpected_answer": {
+      "message": "A Weelist váratlan választ adott."
+    }
+  }
+}

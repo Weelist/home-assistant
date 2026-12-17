@@ -4,7 +4,9 @@ name: Tests
 
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_call:
   schedule:
     - cron: "23 5 * * *"
   workflow_dispatch:

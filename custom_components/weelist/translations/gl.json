@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Esta conta de Weelist xa está conectada.",
+      "already_in_progress": "Xa estás conectando Weelist.",
+      "needs_my_home_assistant": "Weelist necesita My Home Assistant para traerte de volta aquí. Actívao engadindo `my:` á túa configuración e volve tentalo.",
+      "reauth_successful": "Weelist volve estar conectado.",
+      "wrong_account": "Esa é outra conta de Weelist. Entra coa que usabas aquí."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "A conexión con {account} xa non vale. Quizais desconectases Home Assistant desde a app de Weelist. Permíteo de novo para seguir vendo aquí as túas listas.",
+        "title": "Volve conectar Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Non se puido conectar con Weelist. Volve tentalo dentro dun momento."
+    },
+    "connection_removed": {
+      "message": "A conexión con Weelist xa non vale. Volve conectala en Axustes > Dispositivos e Servizos."
+    },
+    "empty_text": {
+      "message": "Escribe o que queres engadir."
+    },
+    "item_not_found": {
+      "message": "Iso xa non está na lista."
+    },
+    "list_not_found": {
+      "message": "Esa lista xa non está en Weelist ou xa non a comparten contigo."
+    },
+    "not_allowed": {
+      "message": "Weelist non permitiu ese cambio."
+    },
+    "quantity_too_long": {
+      "message": "A cantidade pode ter ata {max} caracteres."
+    },
+    "text_too_long": {
+      "message": "O texto pode ter ata {max} caracteres."
+    },
+    "unexpected_answer": {
+      "message": "Weelist deu unha resposta inesperada."
+    }
+  }
+}

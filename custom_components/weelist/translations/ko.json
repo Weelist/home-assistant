@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "이 Weelist 계정은 이미 연결되어 있어요.",
+      "already_in_progress": "지금 Weelist를 연결하는 중이에요.",
+      "needs_my_home_assistant": "Weelist가 여기로 돌아오려면 My Home Assistant가 필요해요. 설정에 `my:`를 추가해서 켠 다음 다시 해 보세요.",
+      "reauth_successful": "Weelist가 다시 연결됐어요.",
+      "wrong_account": "다른 Weelist 계정이에요. 여기서 쓰던 계정으로 로그인하세요."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} 계정과의 연결이 더는 유효하지 않아요. Weelist 앱에서 Home Assistant 연결을 해제했을 수 있어요. 여기서 목록을 계속 보려면 다시 허용해 주세요.",
+        "title": "Weelist 다시 연결하기"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist에 연결하지 못했어요. 잠시 후에 다시 해 보세요."
+    },
+    "connection_removed": {
+      "message": "Weelist와의 연결이 더는 유효하지 않아요. 설정 > 기기 및 서비스에서 다시 연결하세요."
+    },
+    "empty_text": {
+      "message": "추가할 내용을 입력하세요."
+    },
+    "item_not_found": {
+      "message": "그 항목은 이제 목록에 없어요."
+    },
+    "list_not_found": {
+      "message": "그 목록은 Weelist에서 사라졌거나 더는 나와 공유되지 않아요."
+    },
+    "not_allowed": {
+      "message": "Weelist가 그 변경을 허용하지 않았어요."
+    },
+    "quantity_too_long": {
+      "message": "수량은 최대 {max}자까지 쓸 수 있어요."
+    },
+    "text_too_long": {
+      "message": "텍스트는 최대 {max}자까지 쓸 수 있어요."
+    },
+    "unexpected_answer": {
+      "message": "Weelist가 예상하지 못한 응답을 보냈어요."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Acest cont Weelist e deja conectat.",
+      "already_in_progress": "Deja conectezi Weelist.",
+      "needs_my_home_assistant": "Weelist are nevoie de My Home Assistant ca să te aducă înapoi aici. Activează-l adăugând `my:` în configurația ta și încearcă din nou.",
+      "reauth_successful": "Weelist e din nou conectat.",
+      "wrong_account": "Acesta e alt cont Weelist. Intră cu cel pe care îl foloseai aici."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Conexiunea cu {account} nu mai e valabilă. Poate ai deconectat Home Assistant din aplicația Weelist. Permite-o din nou ca să-ți vezi în continuare listele aici.",
+        "title": "Reconectează Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Nu s-a putut conecta la Weelist. Încearcă din nou peste puțin timp."
+    },
+    "connection_removed": {
+      "message": "Conexiunea cu Weelist nu mai e valabilă. Reconectează-o în Configurare > Dispozitive și servicii."
+    },
+    "empty_text": {
+      "message": "Scrie ce vrei să adaugi."
+    },
+    "item_not_found": {
+      "message": "Asta nu mai e în listă."
+    },
+    "list_not_found": {
+      "message": "Lista aceea nu mai e în Weelist sau nu mai e partajată cu tine."
+    },
+    "not_allowed": {
+      "message": "Weelist nu a permis schimbarea."
+    },
+    "quantity_too_long": {
+      "message": "Cantitatea poate avea cel mult {max} caractere."
+    },
+    "text_too_long": {
+      "message": "Textul poate avea cel mult {max} caractere."
+    },
+    "unexpected_answer": {
+      "message": "Weelist a dat un răspuns neașteptat."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Akun Weelist ini sudah terhubung.",
+      "already_in_progress": "Kamu sedang menghubungkan Weelist.",
+      "needs_my_home_assistant": "Weelist butuh My Home Assistant untuk membawamu kembali ke sini. Aktifkan dengan menambahkan `my:` ke konfigurasimu, lalu coba lagi.",
+      "reauth_successful": "Weelist terhubung kembali.",
+      "wrong_account": "Itu akun Weelist yang lain. Masuklah dengan akun yang kamu pakai di sini."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Koneksi dengan {account} sudah tidak berlaku. Mungkin kamu memutuskan Home Assistant dari aplikasi Weelist. Izinkan lagi agar daftarmu tetap terlihat di sini.",
+        "title": "Hubungkan Weelist lagi"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Tidak bisa terhubung ke Weelist. Coba lagi sebentar lagi."
+    },
+    "connection_removed": {
+      "message": "Koneksi dengan Weelist sudah tidak berlaku. Hubungkan lagi di Pengaturan > Perangkat & layanan."
+    },
+    "empty_text": {
+      "message": "Tulis apa yang ingin kamu tambahkan."
+    },
+    "item_not_found": {
+      "message": "Item itu sudah tidak ada di daftar."
+    },
+    "list_not_found": {
+      "message": "Daftar itu sudah tidak ada di Weelist atau sudah tidak dibagikan kepadamu."
+    },
+    "not_allowed": {
+      "message": "Weelist tidak mengizinkan perubahan itu."
+    },
+    "quantity_too_long": {
+      "message": "Jumlah boleh sampai {max} karakter."
+    },
+    "text_too_long": {
+      "message": "Teks boleh sampai {max} karakter."
+    },
+    "unexpected_answer": {
+      "message": "Weelist memberikan jawaban yang tidak terduga."
+    }
+  }
+}

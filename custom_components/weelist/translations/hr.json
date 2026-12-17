@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Ovaj Weelist račun već je povezan.",
+      "already_in_progress": "Već povezuješ Weelist.",
+      "needs_my_home_assistant": "Weelistu treba My Home Assistant da te vrati ovamo. Uključi ga dodavanjem `my:` u svoju konfiguraciju i pokušaj ponovno.",
+      "reauth_successful": "Weelist je ponovno povezan.",
+      "wrong_account": "To je drugi Weelist račun. Prijavi se onim koji si koristio ovdje."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Veza za {account} više ne vrijedi. Možda si isključio Home Assistant iz aplikacije Weelist. Dopusti je ponovno da i dalje vidiš svoje popise ovdje.",
+        "title": "Ponovno poveži Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Nije uspjelo povezivanje s Weelistom. Pokušaj ponovno za trenutak."
+    },
+    "connection_removed": {
+      "message": "Veza s Weelistom više ne vrijedi. Ponovno je poveži u Postavke > Uređaji i usluge."
+    },
+    "empty_text": {
+      "message": "Upiši što želiš dodati."
+    },
+    "item_not_found": {
+      "message": "Toga više nema na popisu."
+    },
+    "list_not_found": {
+      "message": "Tog popisa više nema u Weelistu ili se više ne dijeli s tobom."
+    },
+    "not_allowed": {
+      "message": "Weelist nije dopustio tu promjenu."
+    },
+    "quantity_too_long": {
+      "message": "Količina može imati do {max} znakova."
+    },
+    "text_too_long": {
+      "message": "Tekst može imati do {max} znakova."
+    },
+    "unexpected_answer": {
+      "message": "Weelist je dao neočekivan odgovor."
+    }
+  }
+}

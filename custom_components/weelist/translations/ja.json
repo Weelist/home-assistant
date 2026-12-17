@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "このWeelistアカウントは、すでにつながっています。",
+      "already_in_progress": "Weelistをつないでいる途中です。",
+      "needs_my_home_assistant": "Weelistからここへ戻るにはMy Home Assistantが必要です。設定に `my:` を加えて有効にしてから、もう一度試してください。",
+      "reauth_successful": "Weelistに、またつながりました。",
+      "wrong_account": "別のWeelistアカウントです。ここで使っていたアカウントでログインしてください。"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account}との接続は、もう使えません。WeelistのアプリでHome Assistantの接続を解除したのかもしれません。リストをここで見続けるには、もう一度許可してください。",
+        "title": "Weelistをつなぎ直す"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelistにつなげませんでした。少ししてから、もう一度試してください。"
+    },
+    "connection_removed": {
+      "message": "Weelistとの接続は、もう使えません。「設定 > デバイスとサービス」でつなぎ直してください。"
+    },
+    "empty_text": {
+      "message": "追加したい内容を入力してください。"
+    },
+    "item_not_found": {
+      "message": "その項目は、もうリストにありません。"
+    },
+    "list_not_found": {
+      "message": "そのリストは、Weelistからなくなったか、もうあなたと共有されていません。"
+    },
+    "not_allowed": {
+      "message": "Weelistがその変更を許可しませんでした。"
+    },
+    "quantity_too_long": {
+      "message": "数量は{max}文字までです。"
+    },
+    "text_too_long": {
+      "message": "テキストは{max}文字までです。"
+    },
+    "unexpected_answer": {
+      "message": "Weelistから想定外の応答が返ってきました。"
+    }
+  }
+}

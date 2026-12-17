@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Akaun Weelist ini sudah disambungkan.",
+      "already_in_progress": "Anda sedang menyambungkan Weelist.",
+      "needs_my_home_assistant": "Weelist memerlukan My Home Assistant untuk membawa anda kembali ke sini. Aktifkannya dengan menambah `my:` pada konfigurasi anda, kemudian cuba lagi.",
+      "reauth_successful": "Weelist telah disambungkan semula.",
+      "wrong_account": "Itu akaun Weelist yang lain. Log masuk dengan akaun yang anda gunakan di sini."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Sambungan dengan {account} sudah tidak sah. Mungkin anda memutuskan Home Assistant daripada aplikasi Weelist. Benarkan semula untuk terus melihat senarai anda di sini.",
+        "title": "Sambungkan Weelist semula"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Tidak dapat menyambung ke Weelist. Cuba lagi sebentar nanti."
+    },
+    "connection_removed": {
+      "message": "Sambungan dengan Weelist sudah tidak sah. Sambungkannya semula dalam Settings > Devices & services."
+    },
+    "empty_text": {
+      "message": "Taip apa yang anda mahu tambah."
+    },
+    "item_not_found": {
+      "message": "Perkara itu sudah tiada dalam senarai."
+    },
+    "list_not_found": {
+      "message": "Senarai itu sudah tiada dalam Weelist atau sudah tidak dikongsi dengan anda."
+    },
+    "not_allowed": {
+      "message": "Weelist tidak membenarkan perubahan itu."
+    },
+    "quantity_too_long": {
+      "message": "Kuantiti boleh sehingga {max} aksara."
+    },
+    "text_too_long": {
+      "message": "Teks boleh sehingga {max} aksara."
+    },
+    "unexpected_answer": {
+      "message": "Weelist memberikan jawapan yang tidak dijangka."
+    }
+  }
+}

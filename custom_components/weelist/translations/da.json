@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Denne Weelist-konto er allerede forbundet.",
+      "already_in_progress": "Du er allerede ved at forbinde Weelist.",
+      "needs_my_home_assistant": "Weelist har brug for My Home Assistant for at føre dig tilbage hertil. Slå det til ved at tilføje `my:` til din konfiguration, og prøv igen.",
+      "reauth_successful": "Weelist er forbundet igen.",
+      "wrong_account": "Det er en anden Weelist-konto. Log ind med den, du brugte her."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Forbindelsen med {account} gælder ikke længere. Måske afbrød du Home Assistant fra Weelist-appen. Tillad den igen for fortsat at se dine lister her.",
+        "title": "Forbind Weelist igen"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Kunne ikke få forbindelse til Weelist. Prøv igen om lidt."
+    },
+    "connection_removed": {
+      "message": "Forbindelsen med Weelist gælder ikke længere. Forbind den igen i Indstillinger > Enheder & tjenester."
+    },
+    "empty_text": {
+      "message": "Skriv, hvad du vil tilføje."
+    },
+    "item_not_found": {
+      "message": "Det står ikke længere på listen."
+    },
+    "list_not_found": {
+      "message": "Den liste findes ikke længere i Weelist, eller den deles ikke længere med dig."
+    },
+    "not_allowed": {
+      "message": "Weelist har ikke tilladt den ændring."
+    },
+    "quantity_too_long": {
+      "message": "Mængden må højst være på {max} tegn."
+    },
+    "text_too_long": {
+      "message": "Teksten må højst være på {max} tegn."
+    },
+    "unexpected_answer": {
+      "message": "Weelist gav et uventet svar."
+    }
+  }
+}

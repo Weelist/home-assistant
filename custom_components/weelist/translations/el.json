@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Αυτός ο λογαριασμός Weelist είναι ήδη συνδεδεμένος.",
+      "already_in_progress": "Συνδέεις ήδη το Weelist.",
+      "needs_my_home_assistant": "Το Weelist χρειάζεται το My Home Assistant για να σε φέρει πίσω εδώ. Ενεργοποίησέ το προσθέτοντας `my:` στις ρυθμίσεις σου και δοκίμασε ξανά.",
+      "reauth_successful": "Το Weelist συνδέθηκε ξανά.",
+      "wrong_account": "Αυτός είναι άλλος λογαριασμός Weelist. Μπες με αυτόν που χρησιμοποιούσες εδώ."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Η σύνδεση με τον {account} δεν ισχύει πια. Ίσως αποσύνδεσες το Home Assistant από την εφαρμογή Weelist. Επίτρεψέ την ξανά για να βλέπεις εδώ τις λίστες σου.",
+        "title": "Σύνδεσε ξανά το Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Δεν ήταν δυνατή η σύνδεση με το Weelist. Δοκίμασε ξανά σε λίγο."
+    },
+    "connection_removed": {
+      "message": "Η σύνδεση με το Weelist δεν ισχύει πια. Σύνδεσέ την ξανά στις Ρυθμίσεις > Συσκευές & υπηρεσίες."
+    },
+    "empty_text": {
+      "message": "Γράψε αυτό που θέλεις να προσθέσεις."
+    },
+    "item_not_found": {
+      "message": "Αυτό δεν υπάρχει πια στη λίστα."
+    },
+    "list_not_found": {
+      "message": "Αυτή η λίστα δεν υπάρχει πια στο Weelist ή δεν μοιράζεται πια μαζί σου."
+    },
+    "not_allowed": {
+      "message": "Το Weelist δεν επέτρεψε αυτή την αλλαγή."
+    },
+    "quantity_too_long": {
+      "message": "Η ποσότητα μπορεί να έχει έως {max} χαρακτήρες."
+    },
+    "text_too_long": {
+      "message": "Το κείμενο μπορεί να έχει έως {max} χαρακτήρες."
+    },
+    "unexpected_answer": {
+      "message": "Το Weelist έδωσε μια απροσδόκητη απάντηση."
+    }
+  }
+}

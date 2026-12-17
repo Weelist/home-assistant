@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Tämä Weelist-tili on jo yhdistetty.",
+      "already_in_progress": "Olet jo yhdistämässä Weelistiä.",
+      "needs_my_home_assistant": "Weelist tarvitsee My Home Assistantin, jotta se voi tuoda sinut takaisin tänne. Ota se käyttöön lisäämällä `my:` asetuksiisi ja yritä uudelleen.",
+      "reauth_successful": "Weelist on taas yhdistetty.",
+      "wrong_account": "Tämä on toinen Weelist-tili. Kirjaudu sillä tilillä, jota käytit täällä."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Yhteys tiliin {account} ei enää kelpaa. Ehkä katkaisit Home Assistantin yhteyden Weelist-sovelluksessa. Salli se uudelleen, jotta näet listasi täällä edelleen.",
+        "title": "Yhdistä Weelist uudelleen"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelistiin ei saatu yhteyttä. Yritä hetken kuluttua uudelleen."
+    },
+    "connection_removed": {
+      "message": "Yhteys Weelistiin ei enää kelpaa. Yhdistä se uudelleen kohdassa Asetukset > Laitteet & palvelut."
+    },
+    "empty_text": {
+      "message": "Kirjoita, mitä haluat lisätä."
+    },
+    "item_not_found": {
+      "message": "Se ei ole enää listalla."
+    },
+    "list_not_found": {
+      "message": "Tuota listaa ei enää ole Weelistissä tai sitä ei enää jaeta kanssasi."
+    },
+    "not_allowed": {
+      "message": "Weelist ei sallinut tuota muutosta."
+    },
+    "quantity_too_long": {
+      "message": "Määrässä voi olla enintään {max} merkkiä."
+    },
+    "text_too_long": {
+      "message": "Tekstissä voi olla enintään {max} merkkiä."
+    },
+    "unexpected_answer": {
+      "message": "Weelist antoi odottamattoman vastauksen."
+    }
+  }
+}

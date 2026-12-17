@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Tài khoản Weelist này đã được kết nối.",
+      "already_in_progress": "Bạn đang kết nối Weelist rồi.",
+      "needs_my_home_assistant": "Weelist cần My Home Assistant để đưa bạn quay lại đây. Hãy bật nó bằng cách thêm `my:` vào cấu hình rồi thử lại.",
+      "reauth_successful": "Weelist đã được kết nối lại.",
+      "wrong_account": "Đây là tài khoản Weelist khác. Hãy đăng nhập bằng tài khoản bạn đã dùng ở đây."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Kết nối với {account} không còn hiệu lực. Có thể bạn đã ngắt Home Assistant trong ứng dụng Weelist. Hãy cho phép lại để tiếp tục xem danh sách của bạn ở đây.",
+        "title": "Kết nối lại Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Không kết nối được với Weelist. Hãy thử lại sau một lát."
+    },
+    "connection_removed": {
+      "message": "Kết nối với Weelist không còn hiệu lực. Hãy kết nối lại trong Cài đặt > Thiết bị & dịch vụ."
+    },
+    "empty_text": {
+      "message": "Hãy nhập nội dung bạn muốn thêm."
+    },
+    "item_not_found": {
+      "message": "Mục đó không còn trong danh sách nữa."
+    },
+    "list_not_found": {
+      "message": "Danh sách đó không còn trong Weelist hoặc không còn được chia sẻ với bạn."
+    },
+    "not_allowed": {
+      "message": "Weelist không cho phép thay đổi đó."
+    },
+    "quantity_too_long": {
+      "message": "Số lượng có thể dài tới {max} ký tự."
+    },
+    "text_too_long": {
+      "message": "Văn bản có thể dài tới {max} ký tự."
+    },
+    "unexpected_answer": {
+      "message": "Weelist trả về một phản hồi không mong đợi."
+    }
+  }
+}

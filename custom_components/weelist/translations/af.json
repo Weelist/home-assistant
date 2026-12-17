@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Hierdie Weelist-rekening is reeds gekoppel.",
+      "already_in_progress": "Jy koppel reeds Weelist.",
+      "needs_my_home_assistant": "Weelist het My Home Assistant nodig om jou hierheen terug te bring. Skakel dit aan deur `my:` by jou konfigurasie te voeg en probeer weer.",
+      "reauth_successful": "Weelist is weer gekoppel.",
+      "wrong_account": "Dit is 'n ander Weelist-rekening. Meld aan met die een wat jy hier gebruik het."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Die koppeling met {account} is nie meer geldig nie. Dalk het jy Home Assistant vanaf die Weelist-app ontkoppel. Laat dit weer toe om hier jou lyste te bly sien.",
+        "title": "Koppel Weelist weer"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Kon nie met Weelist verbind nie. Probeer oor 'n oomblik weer."
+    },
+    "connection_removed": {
+      "message": "Die koppeling met Weelist is nie meer geldig nie. Koppel dit weer in Opstellings > Devices & services."
+    },
+    "empty_text": {
+      "message": "Skryf wat jy wil byvoeg."
+    },
+    "item_not_found": {
+      "message": "Dit is nie meer op die lys nie."
+    },
+    "list_not_found": {
+      "message": "Daardie lys is nie meer in Weelist nie, of word nie meer met jou gedeel nie."
+    },
+    "not_allowed": {
+      "message": "Weelist het nie daardie verandering toegelaat nie."
+    },
+    "quantity_too_long": {
+      "message": "Die hoeveelheid mag tot {max} karakters wees."
+    },
+    "text_too_long": {
+      "message": "Die teks mag tot {max} karakters wees."
+    },
+    "unexpected_answer": {
+      "message": "Weelist het 'n onverwagte antwoord gegee."
+    }
+  }
+}

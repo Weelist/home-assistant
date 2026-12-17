@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "ഈ Weelist അക്കൗണ്ട് ഇതിനകം ബന്ധിപ്പിച്ചിട്ടുണ്ട്.",
+      "already_in_progress": "നിങ്ങൾ ഇപ്പോൾത്തന്നെ Weelist ബന്ധിപ്പിക്കുകയാണ്.",
+      "needs_my_home_assistant": "നിങ്ങളെ ഇവിടേക്ക് തിരികെ കൊണ്ടുവരാൻ Weelist-ന് My Home Assistant വേണം. നിങ്ങളുടെ കോൺഫിഗറേഷനിൽ `my:` ചേർത്ത് ഇത് ഓണാക്കി വീണ്ടും ശ്രമിക്കുക.",
+      "reauth_successful": "Weelist വീണ്ടും ബന്ധിപ്പിച്ചു.",
+      "wrong_account": "അത് മറ്റൊരു Weelist അക്കൗണ്ടാണ്. ഇവിടെ ഉപയോഗിച്ചിരുന്നതിൽ ലോഗിൻ ചെയ്യുക."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} ഉള്ള ബന്ധം ഇനി സാധുവല്ല. ഒരുപക്ഷേ Weelist ആപ്പിൽ നിന്ന് Home Assistant വിച്ഛേദിച്ചിരിക്കാം. ഇവിടെ നിങ്ങളുടെ ലിസ്റ്റുകൾ തുടർന്നും കാണാൻ വീണ്ടും അനുവദിക്കുക.",
+        "title": "Weelist വീണ്ടും ബന്ധിപ്പിക്കുക"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist-ലേക്ക് ബന്ധിപ്പിക്കാൻ കഴിഞ്ഞില്ല. അൽപ്പസമയം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക."
+    },
+    "connection_removed": {
+      "message": "Weelist-ലേക്കുള്ള ബന്ധം ഇനി സാധുവല്ല. ക്രമീകരണങ്ങൾ > ഉപകരണങ്ങളും സേവനങ്ങളും എന്നതിൽ വീണ്ടും ബന്ധിപ്പിക്കുക."
+    },
+    "empty_text": {
+      "message": "ചേർക്കേണ്ടത് എഴുതുക."
+    },
+    "item_not_found": {
+      "message": "അത് ഇപ്പോൾ ലിസ്റ്റിൽ ഇല്ല."
+    },
+    "list_not_found": {
+      "message": "ആ ലിസ്റ്റ് ഇപ്പോൾ Weelist-ൽ ഇല്ല, അല്ലെങ്കിൽ അത് ഇനി നിങ്ങളുമായി പങ്കിടുന്നില്ല."
+    },
+    "not_allowed": {
+      "message": "Weelist ആ മാറ്റം അനുവദിച്ചില്ല."
+    },
+    "quantity_too_long": {
+      "message": "അളവിൽ പരമാവധി {max} അക്ഷരങ്ങൾ വരെയാകാം."
+    },
+    "text_too_long": {
+      "message": "വാചകത്തിൽ പരമാവധി {max} അക്ഷരങ്ങൾ വരെയാകാം."
+    },
+    "unexpected_answer": {
+      "message": "Weelist അപ്രതീക്ഷിതമായ മറുപടി നൽകി."
+    }
+  }
+}

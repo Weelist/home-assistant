@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "חשבון Weelist הזה כבר מחובר.",
+      "already_in_progress": "אתם כבר מחברים את Weelist.",
+      "needs_my_home_assistant": "Weelist צריך את My Home Assistant כדי להחזיר אתכם לכאן. מפעילים אותו בהוספת `my:` להגדרות, ומנסים שוב.",
+      "reauth_successful": "Weelist מחובר שוב.",
+      "wrong_account": "זה חשבון Weelist אחר. היכנסו עם החשבון שבו השתמשתם כאן."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "החיבור עם {account} כבר לא תקף. אולי ניתקתם את Home Assistant מהאפליקציה של Weelist. אשרו אותו שוב כדי להמשיך לראות כאן את הרשימות.",
+        "title": "מחברים את Weelist שוב"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "אי אפשר להתחבר ל-Weelist. נסו שוב בעוד רגע."
+    },
+    "connection_removed": {
+      "message": "החיבור עם Weelist כבר לא תקף. מחברים אותו שוב ב-הגדרות > מכשירים ושירותים."
+    },
+    "empty_text": {
+      "message": "כתבו מה רוצים להוסיף."
+    },
+    "item_not_found": {
+      "message": "זה כבר לא ברשימה."
+    },
+    "list_not_found": {
+      "message": "הרשימה הזו כבר לא ב-Weelist, או שכבר לא משותפת איתכם."
+    },
+    "not_allowed": {
+      "message": "Weelist לא אישר את השינוי הזה."
+    },
+    "quantity_too_long": {
+      "message": "הכמות יכולה להכיל עד {max} תווים."
+    },
+    "text_too_long": {
+      "message": "הטקסט יכול להכיל עד {max} תווים."
+    },
+    "unexpected_answer": {
+      "message": "Weelist החזיר תשובה לא צפויה."
+    }
+  }
+}

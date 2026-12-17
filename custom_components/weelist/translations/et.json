@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "See Weelisti konto on juba ühendatud.",
+      "already_in_progress": "Sa ühendad Weelisti juba.",
+      "needs_my_home_assistant": "Weelist vajab My Home Assistanti, et sind siia tagasi tuua. Lülita see sisse, lisades oma seadistusse `my:`, ja proovi uuesti.",
+      "reauth_successful": "Weelist on jälle ühendatud.",
+      "wrong_account": "See on mõni teine Weelisti konto. Logi sisse sellega, mida siin kasutasid."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Ühendus kontoga {account} ei kehti enam. Võib-olla ühendasid Home Assistanti Weelisti rakenduses lahti. Luba see uuesti, et näha siin ka edaspidi oma nimekirju.",
+        "title": "Ühenda Weelist uuesti"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelistiga ei õnnestunud ühendust luua. Proovi hetke pärast uuesti."
+    },
+    "connection_removed": {
+      "message": "Ühendus Weelistiga ei kehti enam. Ühenda see uuesti jaotises Seaded > Seadmed ja teenused."
+    },
+    "empty_text": {
+      "message": "Kirjuta, mida tahad lisada."
+    },
+    "item_not_found": {
+      "message": "Seda pole enam nimekirjas."
+    },
+    "list_not_found": {
+      "message": "Seda nimekirja pole Weelistis enam või seda ei jagata enam sinuga."
+    },
+    "not_allowed": {
+      "message": "Weelist ei lubanud seda muudatust."
+    },
+    "quantity_too_long": {
+      "message": "Kogus võib olla kuni {max} märki."
+    },
+    "text_too_long": {
+      "message": "Tekst võib olla kuni {max} märki."
+    },
+    "unexpected_answer": {
+      "message": "Weelist andis ootamatu vastuse."
+    }
+  }
+}

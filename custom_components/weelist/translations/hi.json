@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "यह Weelist खाता पहले से जुड़ा हुआ है।",
+      "already_in_progress": "आप पहले से Weelist जोड़ रहे हैं।",
+      "needs_my_home_assistant": "Weelist को आपको वापस यहाँ लाने के लिए My Home Assistant चाहिए। अपनी कॉन्फ़िगरेशन में `my:` जोड़कर उसे चालू करें और फिर कोशिश करें।",
+      "reauth_successful": "Weelist फिर से जुड़ गया है।",
+      "wrong_account": "यह कोई दूसरा Weelist खाता है। उसी खाते से लॉग इन करें जो आप यहाँ इस्तेमाल करते थे।"
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} का कनेक्शन अब मान्य नहीं है। शायद आपने Weelist ऐप से Home Assistant को डिस्कनेक्ट कर दिया हो। यहाँ अपनी सूचियाँ देखते रहने के लिए उसे फिर से अनुमति दें।",
+        "title": "Weelist को फिर से जोड़ें"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist से कनेक्ट नहीं हो सका। कुछ देर बाद फिर कोशिश करें।"
+    },
+    "connection_removed": {
+      "message": "Weelist का कनेक्शन अब मान्य नहीं है। उसे Settings > Devices & services में फिर से जोड़ें।"
+    },
+    "empty_text": {
+      "message": "जो जोड़ना है, वह लिखें।"
+    },
+    "item_not_found": {
+      "message": "यह अब सूची में नहीं है।"
+    },
+    "list_not_found": {
+      "message": "यह सूची अब Weelist में नहीं है, या अब आपके साथ साझा नहीं की जाती।"
+    },
+    "not_allowed": {
+      "message": "Weelist ने यह बदलाव करने नहीं दिया।"
+    },
+    "quantity_too_long": {
+      "message": "मात्रा में अधिकतम {max} अक्षर हो सकते हैं।"
+    },
+    "text_too_long": {
+      "message": "लिखे हुए में अधिकतम {max} अक्षर हो सकते हैं।"
+    },
+    "unexpected_answer": {
+      "message": "Weelist से अनपेक्षित जवाब मिला।"
+    }
+  }
+}

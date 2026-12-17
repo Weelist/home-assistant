@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Bu Weelist hesabı zaten bağlı.",
+      "already_in_progress": "Weelist'i zaten bağlıyorsun.",
+      "needs_my_home_assistant": "Weelist'in seni buraya geri getirmesi için My Home Assistant gerekir. Yapılandırmana `my:` ekleyerek aç ve yeniden dene.",
+      "reauth_successful": "Weelist yeniden bağlandı.",
+      "wrong_account": "Bu başka bir Weelist hesabı. Burada kullandığın hesapla giriş yap."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "{account} ile bağlantı artık geçerli değil. Home Assistant'ın bağlantısını Weelist uygulamasından kesmiş olabilirsin. Listelerini burada görmeye devam etmek için yeniden izin ver.",
+        "title": "Weelist'i yeniden bağla"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Weelist'e bağlanılamadı. Biraz sonra yeniden dene."
+    },
+    "connection_removed": {
+      "message": "Weelist ile bağlantı artık geçerli değil. Ayarlar > Cihazlar ve hizmetler bölümünden yeniden bağla."
+    },
+    "empty_text": {
+      "message": "Eklemek istediğini yaz."
+    },
+    "item_not_found": {
+      "message": "Bu artık listede yok."
+    },
+    "list_not_found": {
+      "message": "Bu liste artık Weelist'te yok ya da artık seninle paylaşılmıyor."
+    },
+    "not_allowed": {
+      "message": "Weelist bu değişikliğe izin vermedi."
+    },
+    "quantity_too_long": {
+      "message": "Miktar en çok {max} karakter olabilir."
+    },
+    "text_too_long": {
+      "message": "Metin en çok {max} karakter olabilir."
+    },
+    "unexpected_answer": {
+      "message": "Weelist beklenmedik bir yanıt verdi."
+    }
+  }
+}

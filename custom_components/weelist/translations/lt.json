@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Ši Weelist paskyra jau prijungta.",
+      "already_in_progress": "Jūs jau jungiate Weelist.",
+      "needs_my_home_assistant": "Weelist reikia My Home Assistant, kad sugrąžintų jus čia. Įjunkite jį į konfigūraciją įrašę `my:` ir bandykite dar kartą.",
+      "reauth_successful": "Weelist vėl prijungtas.",
+      "wrong_account": "Tai kita Weelist paskyra. Prisijunkite su ta, kurią naudojote čia."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Ryšys su {account} nebegalioja. Galbūt atjungėte Home Assistant Weelist programėlėje. Leiskite jį dar kartą, kad ir toliau čia matytumėte savo sąrašus.",
+        "title": "Vėl prijunkite Weelist"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Nepavyko prisijungti prie Weelist. Pabandykite dar kartą po akimirkos."
+    },
+    "connection_removed": {
+      "message": "Ryšys su Weelist nebegalioja. Prijunkite jį iš naujo skiltyje Nustatymai > Prietaisai ir paslaugos."
+    },
+    "empty_text": {
+      "message": "Įrašykite, ką norite pridėti."
+    },
+    "item_not_found": {
+      "message": "Šio įrašo sąraše jau nėra."
+    },
+    "list_not_found": {
+      "message": "To sąrašo Weelist nebėra arba juo su jumis nebesidalijama."
+    },
+    "not_allowed": {
+      "message": "Weelist šio pakeitimo neleido."
+    },
+    "quantity_too_long": {
+      "message": "Kiekis gali būti iki {max} simbolių."
+    },
+    "text_too_long": {
+      "message": "Tekstas gali būti iki {max} simbolių."
+    },
+    "unexpected_answer": {
+      "message": "Weelist pateikė netikėtą atsakymą."
+    }
+  }
+}

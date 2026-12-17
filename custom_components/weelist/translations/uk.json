@@ -1,0 +1,46 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Цей акаунт Weelist уже підключено.",
+      "already_in_progress": "Ти вже підключаєш Weelist.",
+      "needs_my_home_assistant": "Щоб повернути тебе сюди, Weelist потрібен My Home Assistant. Увімкни його, додавши `my:` до налаштувань, і спробуй ще раз.",
+      "reauth_successful": "Weelist знову підключено.",
+      "wrong_account": "Це інший акаунт Weelist. Увійди в той, яким користувався тут."
+    },
+    "step": {
+      "reauth_confirm": {
+        "description": "Підключення для {account} більше не діє. Можливо, ти відключив Home Assistant у застосунку Weelist. Дозволь його знову, щоб і далі бачити тут свої списки.",
+        "title": "Підключи Weelist знову"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_reach": {
+      "message": "Не вдалося зв'язатися з Weelist. Спробуй ще раз за хвилину."
+    },
+    "connection_removed": {
+      "message": "Підключення до Weelist більше не діє. Підключи його знову в Налаштування > Пристрої та сервіси."
+    },
+    "empty_text": {
+      "message": "Напиши, що хочеш додати."
+    },
+    "item_not_found": {
+      "message": "Цього вже немає в списку."
+    },
+    "list_not_found": {
+      "message": "Цього списку вже немає у Weelist, або ним із тобою більше не діляться."
+    },
+    "not_allowed": {
+      "message": "Weelist не дозволив цю зміну."
+    },
+    "quantity_too_long": {
+      "message": "Кількість може містити до {max} символів."
+    },
+    "text_too_long": {
+      "message": "Текст може містити до {max} символів."
+    },
+    "unexpected_answer": {
+      "message": "Weelist дав несподівану відповідь."
+    }
+  }
+}
