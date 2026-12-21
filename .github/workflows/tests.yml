@@ -45,13 +45,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # [bluetooth] installs the Bluetooth libraries at the versions Home Assistant itself pins.
+        # Without it, the test tools get the newest ones, which they may not be ready for yet.
         include:
           - home-assistant: oldest supported
-            install: "pytest-homeassistant==2026.11.*"
+            install: '"pytest-homeassistant[bluetooth]==2026.11.*"'
           - home-assistant: current
-            install: "pytest-homeassistant"
+            install: '"pytest-homeassistant[bluetooth]"'
           - home-assistant: next
-            install: "--pre pytest-homeassistant"
+            install: '--pre "pytest-homeassistant[bluetooth]"'
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
