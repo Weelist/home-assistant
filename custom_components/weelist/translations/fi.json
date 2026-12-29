@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Tämä Weelist-tili on jo yhdistetty.",
       "already_in_progress": "Olet jo yhdistämässä Weelistiä.",
+      "authorize_url_timeout": "Weelistin kirjautumissivun avautuminen kesti liian kauan. Yritä uudelleen.",
       "needs_my_home_assistant": "Weelist tarvitsee My Home Assistantin, jotta se voi tuoda sinut takaisin tänne. Ota se käyttöön lisäämällä `my:` asetuksiisi ja yritä uudelleen.",
+      "oauth_error": "Weelist palautti kirjautumistiedot, joita ei voitu lukea. Yritä uudelleen.",
+      "oauth_failed": "Weelist ei pystynyt viemään kirjautumistasi loppuun. Yritä uudelleen.",
+      "oauth_timeout": "Weelistin vastaaminen kesti liian kauan. Yritä uudelleen.",
+      "oauth_unauthorized": "Weelist ei hyväksynyt kirjautumista. Yritä uudelleen.",
       "reauth_successful": "Weelist on taas yhdistetty.",
+      "user_rejected_authorize": "Kirjautuminen Weelistiin peruttiin, joten mitään ei yhdistetty.",
       "wrong_account": "Tämä on toinen Weelist-tili. Kirjaudu sillä tilillä, jota käytit täällä."
     },
     "step": {

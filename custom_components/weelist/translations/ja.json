@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "このWeelistアカウントは、すでにつながっています。",
       "already_in_progress": "Weelistをつないでいる途中です。",
+      "authorize_url_timeout": "Weelistのログインページを開くのに時間がかかりすぎました。もう一度お試しください。",
       "needs_my_home_assistant": "Weelistからここへ戻るにはMy Home Assistantが必要です。設定に `my:` を加えて有効にしてから、もう一度試してください。",
+      "oauth_error": "Weelistから返ってきたログイン情報を読み取れませんでした。もう一度お試しください。",
+      "oauth_failed": "Weelistへのログインを完了できませんでした。もう一度お試しください。",
+      "oauth_timeout": "Weelistからの応答に時間がかかりすぎました。もう一度お試しください。",
+      "oauth_unauthorized": "Weelistがログインを受け付けませんでした。もう一度お試しください。",
       "reauth_successful": "Weelistに、またつながりました。",
+      "user_rejected_authorize": "Weelistへのログインがキャンセルされたため、何も接続されていません。",
       "wrong_account": "別のWeelistアカウントです。ここで使っていたアカウントでログインしてください。"
     },
     "step": {

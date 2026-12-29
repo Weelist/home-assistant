@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Weelist kontu hau konektatuta dago jada.",
       "already_in_progress": "Weelist konektatzen ari zara jada.",
+      "authorize_url_timeout": "Weelist-en saio-hasierako orriak gehiegi behar izan du irekitzeko. Saiatu berriro.",
       "needs_my_home_assistant": "Weelist-ek My Home Assistant behar du hona bueltatzeko. Aktibatu `my:` zure konfigurazioan gehituta eta saiatu berriro.",
+      "oauth_error": "Weelist-ek irakurri ezin izan diren saio-hasierako datuak itzuli ditu. Saiatu berriro.",
+      "oauth_failed": "Weelist-ek ezin izan du zure saio-hasiera amaitu. Saiatu berriro.",
+      "oauth_timeout": "Weelist-ek gehiegi behar izan du erantzuteko. Saiatu berriro.",
+      "oauth_unauthorized": "Weelist-ek ez du saio-hasiera onartu. Saiatu berriro.",
       "reauth_successful": "Weelist berriro konektatuta dago.",
+      "user_rejected_authorize": "Weelist-en saio-hasiera bertan behera utzi da, beraz ez da ezer konektatu.",
       "wrong_account": "Hori beste Weelist kontu bat da. Sartu hemen erabiltzen zenuenarekin."
     },
     "step": {

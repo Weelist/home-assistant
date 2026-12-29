@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Tento účet Weelistu je už připojený.",
       "already_in_progress": "Weelist už připojuješ.",
+      "authorize_url_timeout": "Přihlašovací stránka Weelistu se otevírala příliš dlouho. Zkus to znovu.",
       "needs_my_home_assistant": "Weelist potřebuje My Home Assistant, aby tě mohl vrátit sem. Zapni ho přidáním `my:` do své konfigurace a zkus to znovu.",
+      "oauth_error": "Weelist vrátil přihlašovací údaje, které nešlo přečíst. Zkus to znovu.",
+      "oauth_failed": "Weelist nedokázal dokončit tvoje přihlášení. Zkus to znovu.",
+      "oauth_timeout": "Weelist odpovídal příliš dlouho. Zkus to znovu.",
+      "oauth_unauthorized": "Weelist přihlášení nepřijal. Zkus to znovu.",
       "reauth_successful": "Weelist je zase připojený.",
+      "user_rejected_authorize": "Přihlášení do Weelistu bylo zrušeno, takže se nic nepropojilo.",
       "wrong_account": "Tohle je jiný účet Weelistu. Přihlas se tím, který jsi tu používal."
     },
     "step": {

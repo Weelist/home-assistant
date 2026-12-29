@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Tài khoản Weelist này đã được kết nối.",
       "already_in_progress": "Bạn đang kết nối Weelist rồi.",
+      "authorize_url_timeout": "Trang đăng nhập Weelist mở quá lâu. Hãy thử lại.",
       "needs_my_home_assistant": "Weelist cần My Home Assistant để đưa bạn quay lại đây. Hãy bật nó bằng cách thêm `my:` vào cấu hình rồi thử lại.",
+      "oauth_error": "Weelist gửi lại thông tin đăng nhập không đọc được. Hãy thử lại.",
+      "oauth_failed": "Weelist không thể hoàn tất việc đăng nhập của bạn. Hãy thử lại.",
+      "oauth_timeout": "Weelist phản hồi quá lâu. Hãy thử lại.",
+      "oauth_unauthorized": "Weelist không chấp nhận việc đăng nhập. Hãy thử lại.",
       "reauth_successful": "Weelist đã được kết nối lại.",
+      "user_rejected_authorize": "Việc đăng nhập Weelist đã bị hủy nên không có gì được kết nối.",
       "wrong_account": "Đây là tài khoản Weelist khác. Hãy đăng nhập bằng tài khoản bạn đã dùng ở đây."
     },
     "step": {

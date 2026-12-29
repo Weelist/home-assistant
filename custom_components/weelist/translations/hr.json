@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Ovaj Weelist račun već je povezan.",
       "already_in_progress": "Već povezuješ Weelist.",
+      "authorize_url_timeout": "Stranica za prijavu u Weelist predugo se otvarala. Pokušaj ponovno.",
       "needs_my_home_assistant": "Weelistu treba My Home Assistant da te vrati ovamo. Uključi ga dodavanjem `my:` u svoju konfiguraciju i pokušaj ponovno.",
+      "oauth_error": "Weelist je vratio podatke za prijavu koji se nisu mogli pročitati. Pokušaj ponovno.",
+      "oauth_failed": "Weelist nije uspio dovršiti tvoju prijavu. Pokušaj ponovno.",
+      "oauth_timeout": "Weelist je predugo odgovarao. Pokušaj ponovno.",
+      "oauth_unauthorized": "Weelist nije prihvatio prijavu. Pokušaj ponovno.",
       "reauth_successful": "Weelist je ponovno povezan.",
+      "user_rejected_authorize": "Prijava u Weelist je otkazana, pa ništa nije povezano.",
       "wrong_account": "To je drugi Weelist račun. Prijavi se onim koji si koristio ovdje."
     },
     "step": {

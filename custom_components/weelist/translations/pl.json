@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "To konto Weelist jest już połączone.",
       "already_in_progress": "Weelist jest już w trakcie łączenia.",
+      "authorize_url_timeout": "Strona logowania Weelist otwierała się zbyt długo. Spróbuj ponownie.",
       "needs_my_home_assistant": "Weelist potrzebuje My Home Assistant, żeby odesłać cię tu z powrotem. Włącz je, dodając `my:` do konfiguracji, i spróbuj jeszcze raz.",
+      "oauth_error": "Weelist odesłał dane logowania, których nie udało się odczytać. Spróbuj ponownie.",
+      "oauth_failed": "Weelist nie zdołał dokończyć logowania. Spróbuj ponownie.",
+      "oauth_timeout": "Weelist zbyt długo nie odpowiadał. Spróbuj ponownie.",
+      "oauth_unauthorized": "Weelist nie przyjął logowania. Spróbuj ponownie.",
       "reauth_successful": "Weelist jest znowu połączony.",
+      "user_rejected_authorize": "Logowanie do Weelist zostało anulowane, więc nic nie zostało połączone.",
       "wrong_account": "To inne konto Weelist. Zaloguj się na to, które było tu połączone."
     },
     "step": {

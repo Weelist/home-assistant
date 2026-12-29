@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Оваа сметка во Weelist е веќе поврзана.",
       "already_in_progress": "Веќе го поврзувате Weelist.",
+      "authorize_url_timeout": "Страницата за најава во Weelist се отвораше предолго. Обидете се повторно.",
       "needs_my_home_assistant": "На Weelist му треба My Home Assistant за да ве врати тука. Вклучете го со додавање `my:` во вашата конфигурација и обидете се повторно.",
+      "oauth_error": "Weelist врати податоци за најава што не можеа да се прочитаат. Обидете се повторно.",
+      "oauth_failed": "Weelist не успеа да ја заврши вашата најава. Обидете се повторно.",
+      "oauth_timeout": "Weelist одговараше предолго. Обидете се повторно.",
+      "oauth_unauthorized": "Weelist не ја прифати најавата. Обидете се повторно.",
       "reauth_successful": "Weelist повторно е поврзан.",
+      "user_rejected_authorize": "Најавата во Weelist е откажана, па ништо не е поврзано.",
       "wrong_account": "Тоа е друга сметка во Weelist. Најавете се со онаа што ја користевте тука."
     },
     "step": {

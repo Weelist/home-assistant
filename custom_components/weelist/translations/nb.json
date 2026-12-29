@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Denne Weelist-kontoen er allerede koblet til.",
       "already_in_progress": "Du er allerede i gang med å koble til Weelist.",
+      "authorize_url_timeout": "Påloggingssiden til Weelist brukte for lang tid på å åpne seg. Prøv igjen.",
       "needs_my_home_assistant": "Weelist trenger My Home Assistant for å sende deg tilbake hit. Slå det på ved å legge til `my:` i konfigurasjonen din og prøv igjen.",
+      "oauth_error": "Weelist sendte tilbake påloggingsdata som ikke kunne leses. Prøv igjen.",
+      "oauth_failed": "Weelist klarte ikke å fullføre påloggingen din. Prøv igjen.",
+      "oauth_timeout": "Weelist brukte for lang tid på å svare. Prøv igjen.",
+      "oauth_unauthorized": "Weelist godtok ikke påloggingen. Prøv igjen.",
       "reauth_successful": "Weelist er koblet til igjen.",
+      "user_rejected_authorize": "Påloggingen til Weelist ble avbrutt, så ingenting ble koblet til.",
       "wrong_account": "Det er en annen Weelist-konto. Logg inn med den du brukte her."
     },
     "step": {

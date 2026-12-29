@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "این حساب Weelist از قبل وصل است.",
       "already_in_progress": "همین حالا دارید Weelist را وصل می‌کنید.",
+      "authorize_url_timeout": "باز شدن صفحهٔ ورود Weelist بیش از حد طول کشید. دوباره امتحان کنید.",
       "needs_my_home_assistant": "Weelist برای برگرداندنتان به اینجا به My Home Assistant نیاز دارد. با افزودن `my:` به پیکربندی‌تان آن را روشن کنید و دوباره امتحان کنید.",
+      "oauth_error": "Weelist اطلاعات ورودی فرستاد که خوانده نشد. دوباره امتحان کنید.",
+      "oauth_failed": "Weelist نتوانست ورود شما را کامل کند. دوباره امتحان کنید.",
+      "oauth_timeout": "پاسخ Weelist بیش از حد طول کشید. دوباره امتحان کنید.",
+      "oauth_unauthorized": "Weelist ورود را نپذیرفت. دوباره امتحان کنید.",
       "reauth_successful": "Weelist دوباره وصل شد.",
+      "user_rejected_authorize": "ورود به Weelist لغو شد، بنابراین چیزی وصل نشد.",
       "wrong_account": "این حساب Weelist دیگری است. با همان حسابی وارد شوید که اینجا استفاده می‌کردید."
     },
     "step": {

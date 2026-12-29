@@ -1,5 +1,9 @@
 # Changes
 
+## 0.1.1
+
+- If signing in to Weelist is cancelled or fails, Home Assistant now says what happened in your language, instead of showing a raw code.
+
 ## 0.1.0
 
 The first version. Your Weelist shared lists as to-do lists in Home Assistant:

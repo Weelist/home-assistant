@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Bu Weelist hesabı zaten bağlı.",
       "already_in_progress": "Weelist'i zaten bağlıyorsun.",
+      "authorize_url_timeout": "Weelist giriş sayfasının açılması çok uzun sürdü. Yeniden dene.",
       "needs_my_home_assistant": "Weelist'in seni buraya geri getirmesi için My Home Assistant gerekir. Yapılandırmana `my:` ekleyerek aç ve yeniden dene.",
+      "oauth_error": "Weelist okunamayan giriş bilgileri gönderdi. Yeniden dene.",
+      "oauth_failed": "Weelist girişini tamamlayamadı. Yeniden dene.",
+      "oauth_timeout": "Weelist'in yanıt vermesi çok uzun sürdü. Yeniden dene.",
+      "oauth_unauthorized": "Weelist girişi kabul etmedi. Yeniden dene.",
       "reauth_successful": "Weelist yeniden bağlandı.",
+      "user_rejected_authorize": "Weelist'e giriş iptal edildi, bu yüzden hiçbir şey bağlanmadı.",
       "wrong_account": "Bu başka bir Weelist hesabı. Burada kullandığın hesapla giriş yap."
     },
     "step": {

@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Aquest compte de Weelist ja està connectat.",
       "already_in_progress": "Ja estàs connectant Weelist.",
+      "authorize_url_timeout": "La pàgina d'inici de sessió de Weelist ha trigat massa a obrir-se. Torna-ho a provar.",
       "needs_my_home_assistant": "Weelist necessita My Home Assistant per tornar-te aquí. Activa'l afegint `my:` a la teva configuració i torna-ho a provar.",
+      "oauth_error": "Weelist ha retornat unes dades d'inici de sessió que no s'han pogut llegir. Torna-ho a provar.",
+      "oauth_failed": "Weelist no ha pogut acabar d'iniciar la teva sessió. Torna-ho a provar.",
+      "oauth_timeout": "Weelist ha trigat massa a respondre. Torna-ho a provar.",
+      "oauth_unauthorized": "Weelist no ha acceptat l'inici de sessió. Torna-ho a provar.",
       "reauth_successful": "Weelist torna a estar connectat.",
+      "user_rejected_authorize": "S'ha cancel·lat l'inici de sessió a Weelist, així que no s'ha connectat res.",
       "wrong_account": "Aquest és un altre compte de Weelist. Entra amb el que feies servir aquí."
     },
     "step": {

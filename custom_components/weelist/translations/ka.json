@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "ეს Weelist-ის ანგარიში უკვე დაკავშირებულია.",
       "already_in_progress": "Weelist-ს უკვე აკავშირებ.",
+      "authorize_url_timeout": "Weelist-ის შესვლის გვერდი ზედმეტად დიდხანს იხსნებოდა. სცადე ხელახლა.",
       "needs_my_home_assistant": "Weelist-ს My Home Assistant სჭირდება, რომ აქ დაგაბრუნოს. ჩართე ის: დაამატე `my:` შენს კონფიგურაციაში და თავიდან სცადე.",
+      "oauth_error": "Weelist-მა დააბრუნა შესვლის მონაცემები, რომელთა წაკითხვაც ვერ მოხერხდა. სცადე ხელახლა.",
+      "oauth_failed": "Weelist-მა ვერ დაასრულა შენი შესვლა. სცადე ხელახლა.",
+      "oauth_timeout": "Weelist ზედმეტად დიდხანს პასუხობდა. სცადე ხელახლა.",
+      "oauth_unauthorized": "Weelist-მა შესვლა არ მიიღო. სცადე ხელახლა.",
       "reauth_successful": "Weelist ისევ დაკავშირებულია.",
+      "user_rejected_authorize": "Weelist-ში შესვლა გაუქმდა, ამიტომ არაფერი დაკავშირებულა.",
       "wrong_account": "ეს Weelist-ის სხვა ანგარიშია. შედი იმით, რომელსაც აქ იყენებდი."
     },
     "step": {

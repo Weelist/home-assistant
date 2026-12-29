@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Þessi Weelist-aðgangur er þegar tengdur.",
       "already_in_progress": "Þú ert nú þegar að tengja Weelist.",
+      "authorize_url_timeout": "Innskráningarsíða Weelist var of lengi að opnast. Reyndu aftur.",
       "needs_my_home_assistant": "Weelist þarf My Home Assistant til að koma þér aftur hingað. Kveiktu á því með því að bæta `my:` við stillingarnar þínar og reyndu aftur.",
+      "oauth_error": "Weelist sendi til baka innskráningarupplýsingar sem ekki var hægt að lesa. Reyndu aftur.",
+      "oauth_failed": "Weelist gat ekki lokið innskráningunni þinni. Reyndu aftur.",
+      "oauth_timeout": "Weelist var of lengi að svara. Reyndu aftur.",
+      "oauth_unauthorized": "Weelist samþykkti ekki innskráninguna. Reyndu aftur.",
       "reauth_successful": "Weelist er tengt aftur.",
+      "user_rejected_authorize": "Hætt var við innskráninguna í Weelist, svo ekkert var tengt.",
       "wrong_account": "Þetta er annar Weelist-aðgangur. Skráðu þig inn með þeim sem þú notaðir hér."
     },
     "step": {

@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Mae'r cyfrif Weelist hwn eisoes wedi'i gysylltu.",
       "already_in_progress": "Rwyt ti eisoes yn cysylltu Weelist.",
+      "authorize_url_timeout": "Cymerodd tudalen mewngofnodi Weelist ormod o amser i agor. Rho gynnig arall arni.",
       "needs_my_home_assistant": "Mae angen My Home Assistant ar Weelist i dy ddod â di yn ôl yma. Galluoga ef trwy ychwanegu `my:` at dy ffurfweddiad a thria eto.",
+      "oauth_error": "Anfonodd Weelist fanylion mewngofnodi nad oedd modd eu darllen. Rho gynnig arall arni.",
+      "oauth_failed": "Doedd Weelist ddim yn gallu gorffen dy fewngofnodi. Rho gynnig arall arni.",
+      "oauth_timeout": "Cymerodd Weelist ormod o amser i ateb. Rho gynnig arall arni.",
+      "oauth_unauthorized": "Wnaeth Weelist ddim derbyn y mewngofnodi. Rho gynnig arall arni.",
       "reauth_successful": "Mae Weelist wedi'i gysylltu eto.",
+      "user_rejected_authorize": "Cafodd y mewngofnodi i Weelist ei ganslo, felly does dim byd wedi'i gysylltu.",
       "wrong_account": "Cyfrif Weelist arall yw hwnnw. Mewngofnoda gyda'r un roeddet ti'n ei ddefnyddio yma."
     },
     "step": {

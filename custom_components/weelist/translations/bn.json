@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "এই Weelist অ্যাকাউন্ট আগেই যুক্ত করা আছে।",
       "already_in_progress": "আপনি আগে থেকেই Weelist যুক্ত করছেন।",
+      "authorize_url_timeout": "Weelist-এর লগইন পেজ খুলতে অনেক সময় লেগেছে। আবার চেষ্টা করুন।",
       "needs_my_home_assistant": "আপনাকে এখানে ফিরিয়ে আনতে Weelist-এর My Home Assistant দরকার। আপনার কনফিগারেশনে `my:` যোগ করে সেটি চালু করুন এবং আবার চেষ্টা করুন।",
+      "oauth_error": "Weelist লগইনের যে তথ্য ফেরত পাঠিয়েছে, তা পড়া যায়নি। আবার চেষ্টা করুন।",
+      "oauth_failed": "Weelist আপনার লগইন শেষ করতে পারেনি। আবার চেষ্টা করুন।",
+      "oauth_timeout": "Weelist উত্তর দিতে অনেক সময় নিয়েছে। আবার চেষ্টা করুন।",
+      "oauth_unauthorized": "Weelist লগইনটি গ্রহণ করেনি। আবার চেষ্টা করুন।",
       "reauth_successful": "Weelist আবার যুক্ত হয়েছে।",
+      "user_rejected_authorize": "Weelist-এ লগইন বাতিল হয়েছে, তাই কিছুই যুক্ত হয়নি।",
       "wrong_account": "এটি অন্য একটি Weelist অ্যাকাউন্ট। এখানে যে অ্যাকাউন্ট ব্যবহার করতেন, তাতেই ঢুকুন।"
     },
     "step": {

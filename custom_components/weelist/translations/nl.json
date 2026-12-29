@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Dit Weelist-account is al gekoppeld.",
       "already_in_progress": "Je bent Weelist al aan het koppelen.",
+      "authorize_url_timeout": "De inlogpagina van Weelist deed er te lang over om te openen. Probeer het opnieuw.",
       "needs_my_home_assistant": "Weelist heeft My Home Assistant nodig om je hier terug te brengen. Zet het aan door `my:` aan je configuratie toe te voegen en probeer het opnieuw.",
+      "oauth_error": "Weelist stuurde inloggegevens terug die niet gelezen konden worden. Probeer het opnieuw.",
+      "oauth_failed": "Weelist kon het inloggen niet afronden. Probeer het opnieuw.",
+      "oauth_timeout": "Weelist deed er te lang over om te antwoorden. Probeer het opnieuw.",
+      "oauth_unauthorized": "Weelist heeft het inloggen niet geaccepteerd. Probeer het opnieuw.",
       "reauth_successful": "Weelist is weer gekoppeld.",
+      "user_rejected_authorize": "Het inloggen bij Weelist is geannuleerd, dus er is niets gekoppeld.",
       "wrong_account": "Dat is een ander Weelist-account. Log in met het account dat je hier gebruikte."
     },
     "step": {

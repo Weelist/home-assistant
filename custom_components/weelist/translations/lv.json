@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Šis Weelist konts jau ir savienots.",
       "already_in_progress": "Tu jau savieno Weelist.",
+      "authorize_url_timeout": "Weelist pierakstīšanās lapa atvērās pārāk ilgi. Mēģini vēlreiz.",
       "needs_my_home_assistant": "Weelist vajag My Home Assistant, lai tevi atgrieztu šeit. Ieslēdz to, pievienojot `my:` savai konfigurācijai, un mēģini vēlreiz.",
+      "oauth_error": "Weelist atsūtīja pierakstīšanās datus, kurus neizdevās nolasīt. Mēģini vēlreiz.",
+      "oauth_failed": "Weelist neizdevās pabeigt tavu pierakstīšanos. Mēģini vēlreiz.",
+      "oauth_timeout": "Weelist atbildēja pārāk ilgi. Mēģini vēlreiz.",
+      "oauth_unauthorized": "Weelist nepieņēma pierakstīšanos. Mēģini vēlreiz.",
       "reauth_successful": "Weelist atkal ir savienots.",
+      "user_rejected_authorize": "Pierakstīšanās Weelist tika atcelta, tāpēc nekas netika savienots.",
       "wrong_account": "Tas ir cits Weelist konts. Pieraksties ar to, ko lietoji šeit."
     },
     "step": {

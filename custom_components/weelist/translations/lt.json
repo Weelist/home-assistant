@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Ši Weelist paskyra jau prijungta.",
       "already_in_progress": "Jūs jau jungiate Weelist.",
+      "authorize_url_timeout": "Weelist prisijungimo puslapio atidarymas užtruko per ilgai. Bandykite dar kartą.",
       "needs_my_home_assistant": "Weelist reikia My Home Assistant, kad sugrąžintų jus čia. Įjunkite jį į konfigūraciją įrašę `my:` ir bandykite dar kartą.",
+      "oauth_error": "Weelist grąžino prisijungimo duomenis, kurių nepavyko perskaityti. Bandykite dar kartą.",
+      "oauth_failed": "Weelist nepavyko užbaigti jūsų prisijungimo. Bandykite dar kartą.",
+      "oauth_timeout": "Weelist atsakymas užtruko per ilgai. Bandykite dar kartą.",
+      "oauth_unauthorized": "Weelist nepriėmė prisijungimo. Bandykite dar kartą.",
       "reauth_successful": "Weelist vėl prijungtas.",
+      "user_rejected_authorize": "Prisijungimas prie Weelist atšauktas, todėl nieko nesusieta.",
       "wrong_account": "Tai kita Weelist paskyra. Prisijunkite su ta, kurią naudojote čia."
     },
     "step": {

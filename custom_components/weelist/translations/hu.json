@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Ez a Weelist-fiók már össze van kapcsolva.",
       "already_in_progress": "A Weelist összekapcsolása már folyamatban van.",
+      "authorize_url_timeout": "A Weelist bejelentkezési oldala túl lassan nyílt meg. Próbáld újra.",
       "needs_my_home_assistant": "A Weelistnek szüksége van a My Home Assistantra, hogy visszahozzon ide. Kapcsold be úgy, hogy hozzáadod a `my:` sort a konfigurációhoz, és próbáld újra.",
+      "oauth_error": "A Weelist olyan bejelentkezési adatokat küldött vissza, amelyeket nem lehetett beolvasni. Próbáld újra.",
+      "oauth_failed": "A Weelist nem tudta befejezni a bejelentkezésedet. Próbáld újra.",
+      "oauth_timeout": "A Weelist túl lassan válaszolt. Próbáld újra.",
+      "oauth_unauthorized": "A Weelist nem fogadta el a bejelentkezést. Próbáld újra.",
       "reauth_successful": "A Weelist újra össze van kapcsolva.",
+      "user_rejected_authorize": "A Weelist-bejelentkezés megszakadt, ezért semmi sem lett összekapcsolva.",
       "wrong_account": "Ez egy másik Weelist-fiók. Azzal lépj be, amelyiket itt használtad."
     },
     "step": {

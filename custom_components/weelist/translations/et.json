@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "See Weelisti konto on juba ühendatud.",
       "already_in_progress": "Sa ühendad Weelisti juba.",
+      "authorize_url_timeout": "Weelisti sisselogimisleht avanes liiga kaua. Proovi uuesti.",
       "needs_my_home_assistant": "Weelist vajab My Home Assistanti, et sind siia tagasi tuua. Lülita see sisse, lisades oma seadistusse `my:`, ja proovi uuesti.",
+      "oauth_error": "Weelist saatis tagasi sisselogimisandmed, mida ei õnnestunud lugeda. Proovi uuesti.",
+      "oauth_failed": "Weelist ei suutnud sinu sisselogimist lõpetada. Proovi uuesti.",
+      "oauth_timeout": "Weelist vastas liiga kaua. Proovi uuesti.",
+      "oauth_unauthorized": "Weelist ei aktsepteerinud sisselogimist. Proovi uuesti.",
       "reauth_successful": "Weelist on jälle ühendatud.",
+      "user_rejected_authorize": "Weelisti sisselogimine katkestati, seega midagi ei ühendatud.",
       "wrong_account": "See on mõni teine Weelisti konto. Logi sisse sellega, mida siin kasutasid."
     },
     "step": {

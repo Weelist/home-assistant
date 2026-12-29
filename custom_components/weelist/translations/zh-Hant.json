@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "這個 Weelist 帳號已經連接過了。",
       "already_in_progress": "你正在連接 Weelist。",
+      "authorize_url_timeout": "Weelist 登入頁面開啟時間過長。請再試一次。",
       "needs_my_home_assistant": "Weelist 需要 My Home Assistant 才能帶你回到這裡。請在設定中加入 `my:` 來啟用它，然後再試一次。",
+      "oauth_error": "Weelist 傳回的登入資料無法讀取。請再試一次。",
+      "oauth_failed": "Weelist 無法完成你的登入。請再試一次。",
+      "oauth_timeout": "Weelist 回應時間過長。請再試一次。",
+      "oauth_unauthorized": "Weelist 沒有接受這次登入。請再試一次。",
       "reauth_successful": "Weelist 又連上了。",
+      "user_rejected_authorize": "Weelist 登入已取消，所以沒有連接任何項目。",
       "wrong_account": "這是另一個 Weelist 帳號。請登入你之前在這裡用的那個。"
     },
     "step": {

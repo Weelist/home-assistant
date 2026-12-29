@@ -3,8 +3,14 @@
     "abort": {
       "already_configured": "Tá an cuntas Weelist seo ceangailte cheana féin.",
       "already_in_progress": "Tá Weelist á cheangal agat cheana féin.",
+      "authorize_url_timeout": "Thóg leathanach logála isteach Weelist rófhada le hoscailt. Bain triail eile as.",
       "needs_my_home_assistant": "Teastaíonn My Home Assistant ó Weelist chun tú a thabhairt ar ais anseo. Cuir ar siúl é trí `my:` a chur le do chumraíocht agus bain triail eile as.",
+      "oauth_error": "Sheol Weelist sonraí logála isteach ar ais nárbh fhéidir a léamh. Bain triail eile as.",
+      "oauth_failed": "Níorbh fhéidir le Weelist do logáil isteach a chríochnú. Bain triail eile as.",
+      "oauth_timeout": "Thóg Weelist rófhada le freagra a thabhairt. Bain triail eile as.",
+      "oauth_unauthorized": "Níor ghlac Weelist leis an logáil isteach. Bain triail eile as.",
       "reauth_successful": "Tá Weelist ceangailte arís.",
+      "user_rejected_authorize": "Cealaíodh an logáil isteach i Weelist, mar sin níor ceanglaíodh aon rud.",
       "wrong_account": "Is cuntas Weelist eile é sin. Logáil isteach leis an gceann a bhí in úsáid agat anseo."
     },
     "step": {
